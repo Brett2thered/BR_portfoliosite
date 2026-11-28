@@ -60,7 +60,7 @@ Numbering is reading order: Column 1 top→bottom, then Column 2, then Column 3.
 |---|-----------|------|----------|-------|-------|
 | 9 | **New Project** | Hustle | 1prm.ai | `1PRM_cover_boomerang.mp4` | The "Hustle" card → 1PRM |
 | 10 | **Levels** | Wearable | levels.html | `img_13.png` | Levels |
-| 11 | **Triton Player** | Transport | tritonsubs.com (T3300-6) | (video) | Triton submarine |
+| 11 | **Triton Player** | Transport | triton-submarines.html | (video) | Triton Submarines project and interactive walkthrough |
 | 12 | **Stats Card** | Stats | — | — | Stat: "$127.7 million collectively raised by teams I’ve helped found, build and grow with" |
 | 13 | **Meta** | Work | fb.html | `img_9.gif` | Meta / Facebook |
 | 14 | **Reference Card** | Reference | nirandfar.com | `img_12.png` | Testimonial — **Nir Eyal** |

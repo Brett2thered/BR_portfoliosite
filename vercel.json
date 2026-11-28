@@ -30,6 +30,77 @@
           "value": "text/markdown; charset=utf-8"
         }
       ]
+    },
+    {
+      "source": "/triton-submarines",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Link",
+          "value": "</triton-submarines.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\""
+        }
+      ]
+    },
+    {
+      "source": "/triton-submarines",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Markdown-Tokens",
+          "value": "817"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/triton-submarines.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Markdown-Tokens",
+          "value": "817"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/markdown/triton-submarines.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Markdown-Tokens",
+          "value": "817"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -71,6 +142,37 @@
     {
       "source": "/orbi.md",
       "destination": "/markdown/orbi.md"
+    },
+    {
+      "source": "/triton-submarines",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ],
+      "destination": "/markdown/triton-submarines.md"
+    },
+    {
+      "source": "/triton-submarines.md",
+      "destination": "/markdown/triton-submarines.md"
+    },
+    {
+      "source": "/triton-submarines",
+      "destination": "/triton-submarines.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/triton-submarines.html",
+      "destination": "/triton-submarines",
+      "permanent": true
+    },
+    {
+      "source": "/triton-submarines/",
+      "destination": "/triton-submarines",
+      "permanent": true
     }
   ]
 }

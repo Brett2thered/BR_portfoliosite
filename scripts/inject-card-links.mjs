@@ -5,6 +5,13 @@ const path = new URL('../export/index.html', import.meta.url);
 const html = await readFile(path, 'utf8');
 const links = [
   {
+    name: 'Triton',
+    pattern: /<a\b[^>]*\bdata-framer-name="Triton Player"[^>]*>/g,
+    url: 'triton-submarines.html',
+    label: 'Explore the Triton Submarines project',
+    target: '_self',
+  },
+  {
     name: 'MindOS / TEDx',
     pattern: /<a\b[^>]*\bdata-framer-name="TedX"[^>]*>/g,
     url: '/mindos',

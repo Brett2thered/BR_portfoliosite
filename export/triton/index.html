@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a171a">
+  <meta name="description" content="Explore Triton's personal submarine touchscreen in an interactive dive through navigation, cameras, diagnostics, and robot arm control.">
+  <title>Triton — Submarine interface · Brett Red</title>
+  <link rel="stylesheet" href="walkthrough.css">
+  <link rel="stylesheet" href="cameras.css">
+</head>
+<body>
+<main id="dive" aria-label="Triton submarine walkthrough">
+  <div class="stage" data-beat="0">
+    <video class="reef" poster="../assets/triton/reef.webp" muted playsinline loop preload="metadata" aria-hidden="true"></video>
+    <div class="water-shade"></div>
+    <h1 class="intro">Personal submarines are not so personal as they require a captain. They require a captain because they lack sensors and rely on outdated tech</h1>
+    <div class="instrument">
+      <div class="stand"></div>
+      <div class="glass">
+        <div class="navigation-view mode-page is-current" data-map-view="home">
+        <div class="navigation-track">
+        <div class="map-scene" aria-hidden="true">
+          <div class="terrain-framing">
+            <svg class="seafloor" viewBox="0 0 2792 1596" xmlns="http://www.w3.org/2000/svg">
+              <image class="terrain-image" href="../assets/triton/terrain.webp" width="2792" height="1596" preserveAspectRatio="xMidYMid slice"/>
+              <g class="waypoint" transform="translate(1334.13 463.57)">
+                <g class="map-symbol">
+                  <image href="../assets/triton/355a2.svg" x="-37.16" y="-37.16" width="74.32" height="74.32"/>
+                  <image href="../assets/triton/935e2.svg" x="-24.52" y="-24.52" width="49.04" height="49.04"/>
+                  <image href="../assets/triton/7c5d1.svg" x="-14.37" y="-14.37" width="28.74" height="28.74"/>
+                  <image href="../assets/triton/33ce3.svg" x="-1" y="-7.79" width="2" height="102.83"/>
+                  <text x="0" y="-52" text-anchor="middle">Reef crest</text>
+                </g>
+              </g>
+              <g class="locator" transform="translate(1181.5 790.5)">
+                <image href="../assets/triton/4f02a.svg" x="-47.5" y="-47.5" width="95" height="95"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="cockpit-map-hud" aria-hidden="true"><div class="home-design">
+          <div style="position:absolute;height:1134px;left:1652px;top:0;width:719px;background-image:linear-gradient(91.69770996302773deg, rgb(44, 44, 44) 56.541%, rgba(44, 44, 44, 0) 100.45%)" data-node-id="1:73"></div>
+        <div style="position:absolute;background:#101010;height:291.845px;left:1652.8px;top:801.8px;width:56.642px" data-node-id="201:17"></div>
+        <div style="position:absolute;display:contents;left:1257px;top:0" data-node-id="1:80">
+          <p style="position:absolute;font-weight:700;line-height:normal;left:1404px;font-size:62px;color:white;top:398px;white-space:nowrap" data-node-id="1:81">
+            1000m
+          </p>
+          <p style="position:absolute;font-weight:700;line-height:normal;left:1484px;font-size:62px;color:white;top:503px;white-space:nowrap" data-node-id="1:82">
+            2.2k
+          </p>
+          <div style="position:absolute;display:contents;left:1573px;top:0" data-node-id="1:83">
+            <div style="position:absolute;display:flex;height:355px;align-items:center;justify-content:center;left:1574px;top:0;width:111.796px" data-node-id="1:84">
+              <div style="flex:none;rotate:90deg">
+                <div style="height:111.796px;position:relative;width:355px">
+                  <img alt="" style="position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%" src="../assets/triton/24843.svg" />
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute;display:flex;height:355px;align-items:center;justify-content:center;left:1574px;top:365px;width:111.796px" data-node-id="1:116">
+              <div style="flex:none;rotate:90deg">
+                <div style="height:111.796px;position:relative;width:355px">
+                  <div style="position:absolute;inset:0 -3.39% -147.77% 0">
+                    <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/ec8c9.svg" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute;display:flex;height:355px;align-items:center;justify-content:center;left:1573px;top:741px;width:111.796px" data-node-id="1:149">
+              <div style="flex:none;rotate:90deg">
+                <div style="height:111.796px;position:relative;width:355px">
+                  <div style="position:absolute;inset:0 -3.39% 0 0">
+                    <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/478f5.svg" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;display:flex;height:353px;align-items:center;justify-content:center;left:1257px;top:795px;width:453px" data-node-id="1:182">
+            <div style="rotate:-90deg;flex:none">
+              <div style="height:453px;position:relative;width:353px;background-image:linear-gradient(116.46304060416651deg, rgb(33, 34, 41) 52.808%, rgba(38, 38, 42, 0.02) 84.942%)"></div>
+            </div>
+          </div>
+        </div>
+          <div style="position:absolute;background:rgba(255,255,255,0.4);border-width:6px;border-style:solid;border-color:white;height:222px;left:3404px;border-radius:10px;top:850px;width:35px" data-node-id="23:11"></div>
+          <div style="position:absolute;background:white;border-width:6.294px;border-style:solid;border-color:white;height:162px;left:3403px;border-bottom-left-radius:10.489px;border-bottom-right-radius:10.489px;top:922px;width:37px" data-node-id="23:12"></div>
+          <div style="position:absolute;left:3394px;width:55px;height:55px;top:887px" data-node-id="23:13">
+          <div style="position:absolute;inset:0 -7.27% -14.55% -7.27%">
+            <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/ade4b.svg" />
+          </div>
+        </div>
+          <div style="position:absolute;inset:80.93% 0.68% 17.19% 98.71%" data-node-id="23:56">
+          <div style="position:absolute;inset:-7.16%">
+            <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/08c17.svg" />
+          </div>
+        </div>
+          <div style="position:absolute;display:contents;left:1731.11px;top:210px" data-node-id="1:226">
+          <div style="position:absolute;display:flex;height:289.734px;align-items:center;justify-content:center;left:1823px;top:210px;width:291.171px" data-node-id="1:227">
+            <div style="flex:none;rotate:-24.63deg">
+              <div style="height:217.615px;position:relative;width:220.534px">
+                <div style="position:absolute;inset:-38.41% -37.9%">
+                  <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/aaf54.svg" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;display:flex;height:358.245px;align-items:center;justify-content:center;left:1924.98px;top:398.23px;width:360.022px" data-node-id="1:228">
+            <div style="flex:none;rotate:-24.63deg">
+              <div style="height:269.073px;position:relative;width:272.682px">
+                <div style="position:absolute;inset:-46.6% -45.98%">
+                  <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/39533.svg" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;left:1873.57px;width:327.249px;height:327.249px;top:315.74px" data-node-id="1:229">
+            <div style="position:absolute;inset:-19.16% -22.99% -26.82% -22.99%">
+              <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/ded7a.svg" />
+            </div>
+          </div>
+          <div style="position:absolute;left:1931.66px;width:211.061px;height:211.061px;top:375.92px" data-node-id="1:230">
+            <img alt="" style="position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%" src="../assets/triton/3cc4d.svg" />
+          </div>
+          <div style="position:absolute;display:contents;left:1731.11px;top:376.46px" data-node-id="1:231">
+            <div style="position:absolute;left:1967.19px;width:140.011px;height:140.011px;top:411.6px" data-node-id="1:233">
+              <div style="position:absolute;inset:-13.43% -17.91% -22.39% -17.91%">
+                <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/ba009.svg" />
+              </div>
+            </div>
+            <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:normal;left:2036.61px;font-size:19.225px;text-align:center;color:white;top:510.23px;white-space:nowrap" data-node-id="1:234">
+              NE
+            </p>
+            <div style="position:absolute;display:contents;font-weight:500;left:1731.11px;color:white;top:450.74px" data-node-id="1:235">
+              <p style="translate:-50% 0;position:absolute;height:50.989px;line-height:normal;left:2029.25px;font-size:43.13170291900635px;text-align:center;top:456.17px;width:87.35px" data-node-id="1:236">
+                260
+              </p>
+              <p style="position:absolute;height:50.989px;line-height:normal;left:1731.11px;font-size:23.781149311065676px;top:797.01px;width:223.705px" data-node-id="201:18">Max depth</p>
+              <div style="translate:-50% 0;translate:-50% -50%;position:absolute;display:flex;flex-direction:column;height:25.912px;justify-content:center;line-height:0;left:2092.78px;font-size:66.871px;text-align:center;top:463.69px;width:46.392px" data-node-id="1:237">
+                <p style="line-height:normal;font-size:43.13170291900635px">。</p>
+              </div>
+            </div>
+            <div style="position:absolute;left:1972.35px;width:28.838px;height:28.838px;top:376.46px" data-node-id="1:238">
+              <div style="position:absolute;inset:-37.68% -43.48% -49.27% -43.48%">
+                <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/d5ab0.svg" />
+              </div>
+            </div>
+          </div>
+          <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:0;left:2041.88px;font-size:23.405px;text-align:center;color:white;top:345.08px;white-space:nowrap" data-node-id="1:241">
+            <span style="line-height:normal;font-size:15.096095037460328px">0</span>
+            <span style="line-height:normal;font-size:15.096095037460328px">。</span>
+          </p>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:37.419px;align-items:center;justify-content:center;left:1979.35px;top:352.55px;width:41.811px" data-node-id="1:242">
+            <div style="rotate:-30deg;flex:none">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">330。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:33.419px;align-items:center;justify-content:center;left:2106.07px;top:359.75px;width:34.883px" data-node-id="1:243">
+            <div style="flex:none;rotate:30deg">
+              <p style="font-weight:500;line-height:0;opacity:.5;position:relative;font-size:0px;text-align:center;color:white;white-space:nowrap">
+                <span style="font-weight:400;line-height:normal;font-size:12.400365142822267px">30</span>
+                <span style="font-weight:400;line-height:normal;font-size:12.400365142822267px">。</span>
+              </p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:34.883px;align-items:center;justify-content:center;left:2146.49px;top:405.68px;width:33.419px" data-node-id="1:244">
+            <div style="flex:none;rotate:60deg">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">60。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:41.811px;align-items:center;justify-content:center;left:1932.48px;top:392.34px;width:37.419px" data-node-id="1:245">
+            <div style="rotate:-60deg;flex:none">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">300。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:40.945px;align-items:center;justify-content:center;left:1927.48px;top:516.06px;width:36.919px" data-node-id="1:246">
+            <div style="rotate:-120deg;flex:none">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">240。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:40.079px;align-items:center;justify-content:center;left:2141.44px;top:524.13px;width:36.419px" data-node-id="1:247">
+            <div style="flex:none;rotate:120deg">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">120。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:37.769px;align-items:center;justify-content:center;left:1972.35px;top:564.68px;width:40.224px" data-node-id="1:248">
+            <div style="rotate:-145deg;flex:none">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">210。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:37.769px;align-items:center;justify-content:center;left:2093.29px;top:570.34px;width:40.224px" data-node-id="1:249">
+            <div style="flex:none;rotate:145deg">
+              <p style="font-weight:400;line-height:normal;opacity:.5;position:relative;font-size:12.400365142822267px;text-align:center;color:white;white-space:nowrap">150。</p>
+            </div>
+          </div>
+          <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:normal;left:2034.7px;font-size:23.405px;text-align:center;color:white;top:287.32px;white-space:nowrap" data-node-id="1:250">
+            N
+          </p>
+          <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:normal;left:2215.84px;color:#939ba4;font-size:23.405px;text-align:center;top:462.6px;white-space:nowrap" data-node-id="1:251">
+            E
+          </p>
+          <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:normal;left:2034.54px;color:#939ba4;font-size:23.405px;text-align:center;top:645.91px;white-space:nowrap" data-node-id="1:252">
+            S
+          </p>
+          <p style="translate:-50% 0;position:absolute;font-weight:500;line-height:normal;left:1854.56px;color:#939ba4;font-size:23.405px;text-align:center;top:465.52px;white-space:nowrap" data-node-id="1:253">
+            W
+          </p>
+          <div style="translate:-50% 0;position:absolute;display:flex;align-items:center;justify-content:center;left:2026.1px;top:587.56px" data-node-id="1:254">
+            <div style="flex:none;rotate:180deg">
+              <p style="font-weight:500;line-height:normal;position:relative;font-size:15.096095037460328px;text-align:center;color:white;white-space:nowrap">180。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:42px;align-items:center;justify-content:center;left:1917.66px;top:450.27px;width:28px" data-node-id="1:255">
+            <div style="rotate:-90deg;flex:none">
+              <p style="font-weight:500;line-height:normal;position:relative;font-size:15.096095037460328px;text-align:center;color:white;white-space:nowrap">270。</p>
+            </div>
+          </div>
+          <div style="translate:-50% 0;position:absolute;display:flex;height:34px;align-items:center;justify-content:center;left:2157.15px;top:468.45px;width:28px" data-node-id="1:256">
+            <div style="flex:none;rotate:90deg">
+              <p style="font-weight:500;line-height:normal;position:relative;font-size:15.096095037460328px;text-align:center;color:white;white-space:nowrap">90。</p>
+            </div>
+          </div>
+          <div style="position:absolute;height:315.129px;left:1879.42px;top:322.01px;width:315.547px" data-node-id="1:257">
+            <img alt="" style="position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%" src="../assets/triton/b1c60.svg" />
+          </div>
+        </div>
+        </div></div>
+        <section class="panel chart" aria-label="Map" aria-description="Planned destination is Reef crest." inert>
+          <dl class="coordinates"><div><dt>Latitude</dt><dd id="lat">24.6128° N</dd></div><div><dt>Longitude</dt><dd id="lon">76.8152° W</dd></div><div><dt>Dive time</dt><dd id="elapsed">00:18:42</dd></div></dl>
+          <label class="zoom"><span>Zoom</span><input id="zoom" type="range" min="1" max="3" value="1" step=".01" aria-label="Map zoom"><output for="zoom">1.0×</output></label>
+        </section>
+        <div class="original"><div class="home-design" aria-hidden="true">
+        <div style="position:absolute;background:rgba(255,255,255,0.4);border-width:6px;border-style:solid;border-color:white;height:483px;left:20px;border-radius:10px;top:30px;width:35px" data-node-id="1:74"></div>
+        <div style="position:absolute;background:white;border-width:6.294px;border-style:solid;border-color:white;height:352px;left:19px;border-bottom-left-radius:10.489px;border-bottom-right-radius:10.489px;top:186px;width:37px" data-node-id="1:76"></div>
+        <div style="position:absolute;background:white;border-width:6px;border-style:solid;border-color:white;height:500px;left:20px;border-radius:10px;top:570px;width:35px" data-node-id="1:78"></div>
+        <div style="position:absolute;background:#fa0;border-width:6.294px;border-style:solid;border-color:white;height:280.359px;left:20px;border-bottom-left-radius:10.489px;border-bottom-right-radius:10.489px;top:789.64px;width:35px" data-node-id="201:4"></div>
+        <div style="position:absolute;display:contents;left:1183.12px;top:44px" data-node-id="201:12">
+          <div style="position:absolute;display:flex;height:35px;align-items:center;justify-content:center;left:1183.12px;top:44px;width:409px" data-node-id="1:75">
+            <div style="flex:none;rotate:90deg">
+              <div style="background:rgba(255,255,255,0.4);border-width:6px;border-style:solid;border-color:white;height:409px;position:relative;border-radius:10px;width:35px"></div>
+            </div>
+          </div>
+          <div style="position:absolute;display:flex;height:35px;align-items:center;justify-content:center;left:1183.12px;top:175.5px;width:409px" data-node-id="201:7">
+            <div style="flex:none;rotate:90deg">
+              <div style="background:rgba(255,255,255,0.4);border-width:6px;border-style:solid;border-color:white;height:409px;position:relative;border-radius:10px;width:35px"></div>
+            </div>
+          </div>
+          <div style="position:absolute;display:flex;height:35px;align-items:center;justify-content:center;left:1183.12px;top:44px;width:306.709px" data-node-id="1:77">
+            <div style="flex:none;rotate:90deg">
+              <div style="background:white;border-width:0px;border-style:solid;border-color:white;height:306.709px;position:relative;border-bottom-left-radius:10.489px;border-bottom-right-radius:10.489px;width:35px"></div>
+            </div>
+          </div>
+          <div style="position:absolute;display:flex;height:35px;align-items:center;justify-content:center;left:1183.12px;top:175.5px;width:385.25px" data-node-id="201:8">
+            <div style="flex:none;rotate:90deg">
+              <div style="background:white;border-width:0px;border-style:solid;border-color:white;height:385.25px;position:relative;border-bottom-left-radius:10.489px;border-bottom-right-radius:10.489px;width:35px"></div>
+            </div>
+          </div>
+          <p style="position:absolute;font-weight:700;line-height:0;left:calc(50% - 226.38px);font-size:0px;text-shadow:0px 2.233px 2.233px rgba(0,0,0,0.25);color:white;top:98px;width:119px" data-node-id="1:183">
+            <span style="line-height:normal;font-size:34.616px">20</span>
+            <span style="line-height:normal;font-size:20.099px">kWh</span>
+          </p>
+          <p style="position:absolute;font-weight:700;line-height:normal;left:calc(50% - 544.88px);font-size:34.616px;text-shadow:0px 2.233px 2.233px rgba(0,0,0,0.25);color:white;top:98px;width:136.5px" data-node-id="201:10">
+            Battery
+          </p>
+          <p style="position:absolute;font-weight:700;line-height:normal;left:calc(50% - 544.88px);font-size:34.616px;text-shadow:0px 2.233px 2.233px rgba(0,0,0,0.25);color:white;top:229.5px;width:119px" data-node-id="201:11">
+            CO2
+          </p>
+          <p style="position:absolute;font-weight:700;line-height:0;left:calc(50% - 216.28px);font-size:0px;text-shadow:0px 2.233px 2.233px rgba(0,0,0,0.25);color:white;top:229.5px;width:86.631px" data-node-id="201:9">
+            <span style="line-height:normal;font-size:34.616px">120</span>
+            <span style="line-height:normal;font-size:20.099px">L</span>
+          </p>
+        </div>
+        <div style="position:absolute;left:14px;width:47px;height:47px;top:163px" data-node-id="1:184">
+          <div style="position:absolute;inset:-72.34%">
+            <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/86462.svg" />
+          </div>
+        </div>
+        <div style="position:absolute;left:14px;width:47px;height:47px;top:748px" data-node-id="201:2">
+          <div style="position:absolute;inset:-72.34%">
+            <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/86462.svg" />
+          </div>
+        </div>
+        <div style="position:absolute;inset:15.31% 98.48% 82.01% 0.65%" data-node-id="1:185">
+          <div style="position:absolute;inset:-6.67%">
+            <img alt="" style="display:block;max-width:none;width:100%;height:100%" src="../assets/triton/1fa96.svg" />
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:92px;top:39px" data-node-id="23:8">
+          <div style="position:absolute;left:61px;mask-repeat:no-repeat;mask-position:31px 1px;mask-size:512px 511px;width:552px;height:552px;top:38px;mask-image:url('../assets/triton/61107.svg')" data-node-id="23:2">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" data-home-feed="Port" src="../assets/triton/port.webp" />
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:92px;top:480px" data-node-id="23:6">
+          <div style="position:absolute;height:612px;left:61px;mask-repeat:no-repeat;mask-position:31px 43px;mask-size:1042px 511px;top:524px;width:1072px;mask-image:url('../assets/triton/2944e.svg')" data-node-id="23:4">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" data-home-feed="Keel" src="../assets/triton/keel.webp" />
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:622px;top:39px" data-node-id="23:10">
+          <div style="position:absolute;height:548px;left:609px;mask-repeat:no-repeat;mask-position:13px 0px;mask-size:512px 511px;top:39px;width:934px;mask-image:url('../assets/triton/61107.svg')" data-node-id="23:3">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" data-home-feed="Starboard" src="../assets/triton/starboard.webp" />
+          </div>
+        </div>
+        </div>
+          <div class="home-capture" role="group" aria-label="Cockpit cameras" inert>
+            <div data-capture-feed="Port"></div>
+            <div data-capture-feed="Starboard"></div>
+            <div data-capture-feed="Keel"></div>
+          </div>
+        </div>
+        <div class="home-capture-status" role="status" aria-live="polite" hidden></div>
+        </div>
+        </div>
+        <section class="panel cameras mode-page" aria-label="Camera array" inert>
+          <div class="feeds">
+            <div class="camera-feed floating-feed" data-feed-name="Floating camera">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Floating camera feed" aria-expanded="false"><img src="../assets/triton/floating.webp" alt="Champagne-silver Triton from a detached camera above the bow"></button>
+              <div class="capture-controls"></div>
+            </div>
+            <div class="camera-feed surface-feed" data-feed-name="Surface">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Surface feed" aria-expanded="false"><img src="../assets/triton/surface.webp" alt="Upward fisheye view of fish beneath the sunlit surface"></button>
+              <div class="capture-controls"></div>
+            </div>
+            <div class="camera-feed cabin-feed" data-feed-name="Cabin">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Cabin feed" aria-expanded="false"><img src="../assets/triton/cabin.webp" alt="Cabin-mounted fisheye view of the passengers and seats inside the acrylic sphere"></button>
+              <div class="capture-controls"></div>
+            </div>
+            <div class="camera-feed port-feed" data-feed-name="Port">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Port feed" aria-expanded="false"><img src="../assets/triton/port.webp" alt="Coral seen from the port side"></button>
+              <div class="capture-controls"></div>
+            </div>
+            <div class="camera-feed starboard-feed" data-feed-name="Starboard">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Starboard feed" aria-expanded="false"><img src="../assets/triton/starboard.webp" alt="Reef shelf off the starboard side"></button>
+              <div class="capture-controls"></div>
+            </div>
+            <div class="camera-feed keel-feed" data-feed-name="Keel">
+              <button type="button" class="feed-toggle" aria-label="Enlarge Keel feed" aria-expanded="false"><img src="../assets/triton/keel.webp" alt="Coral head directly beneath the submersible"></button>
+              <div class="capture-controls"></div>
+            </div>
+          </div>
+          <p class="capture-status" role="status" aria-live="polite"></p>
+        </section>
+        <section class="panel diagnostic mode-page" aria-label="Diagnostics" inert>
+          <div class="model-window" tabindex="0" role="group" aria-label="Rotate the Triton submarine by dragging or using the arrow keys"><canvas id="vessel" role="img" aria-label="Dark gray Triton with a transparent spherical pressure hull, cabin seats and twin air cylinders on the aft deck"></canvas><span class="drag-hint">↔ Drag to rotate</span></div>
+          <div class="systems-console">
+            <div class="system-tabs" role="tablist" aria-label="Diagnostic systems">
+              <button type="button" role="tab" id="tab-overview" aria-controls="system-overview" aria-selected="true">Overview</button>
+              <button type="button" role="tab" id="tab-climate" aria-controls="system-climate" aria-selected="false" tabindex="-1">Climate</button>
+              <button type="button" role="tab" id="tab-air" aria-controls="system-air" aria-selected="false" tabindex="-1">Air supply</button>
+              <button type="button" role="tab" id="tab-power" aria-controls="system-power" aria-selected="false" tabindex="-1">Power</button>
+            </div>
+            <div class="system-page" role="tabpanel" id="system-overview" aria-labelledby="tab-overview">
+              <dl class="metrics">
+                <div><dt>Cabin temp</dt><dd><span data-cabin-temp>22.0</span><em>°C</em></dd></div>
+                <div><dt>Battery</dt><dd>82<em>%</em></dd></div>
+                <div><dt>Depth</dt><dd>24<em>m</em></dd></div>
+                <div><dt>Cabin oxygen</dt><dd>20.9<em>%</em></dd></div>
+              </dl>
+              <div class="system-actions"><span class="system-state" role="status" id="check-result">Hull sealed · Bilge dry</span><button type="button" id="run-check">Run check</button></div>
+            </div>
+            <div class="system-page" role="tabpanel" id="system-climate" aria-labelledby="tab-climate" hidden>
+              <dl class="metrics">
+                <div><dt>Cabin temp</dt><dd><span data-cabin-temp>22.0</span><em>°C</em></dd></div>
+                <div><dt>Humidity</dt><dd>46<em>% RH</em></dd></div>
+                <div><dt>Target temp</dt><dd class="setpoint"><button type="button" id="cooler" aria-label="Lower target temperature">−</button><span><span id="target-temp">22</span><em>°C</em></span><button type="button" id="warmer" aria-label="Raise target temperature">+</button></dd></div>
+                <div><dt>Cabin fan</dt><dd><span id="fan-speed">840</span><em>rpm</em></dd></div>
+              </dl>
+              <div class="system-actions"><span class="system-state" id="thermal-state">Holding temperature</span><button type="button" id="fan-boost" aria-pressed="false">Fan boost</button></div>
+            </div>
+            <div class="system-page" role="tabpanel" id="system-air" aria-labelledby="tab-air" hidden>
+              <dl class="metrics">
+                <div><dt>Cabin oxygen</dt><dd>20.9<em>%</em></dd></div>
+                <div><dt>Carbon dioxide</dt><dd>640<em>ppm</em></dd></div>
+                <div><dt>Cabin pressure</dt><dd>1.0<em>bar</em></dd></div>
+                <div><dt>Air tank pressure</dt><dd>186<em>bar</em></dd></div>
+              </dl>
+              <div class="system-actions"><span class="system-state">CO₂ scrubber online</span></div>
+            </div>
+            <div class="system-page" role="tabpanel" id="system-power" aria-labelledby="tab-power" hidden>
+              <dl class="metrics">
+                <div><dt>Battery</dt><dd>82<em>%</em></dd></div>
+                <div><dt>Power draw</dt><dd><span id="power-draw">3.2</span><em>kW</em></dd></div>
+                <div><dt>Battery temp</dt><dd>26<em>°C</em></dd></div>
+                <div><dt>DC bus</dt><dd>48.2<em>V</em></dd></div>
+              </dl>
+              <div class="system-actions"><span class="system-state">Thrusters online · Reserve ready</span></div>
+            </div>
+          </div>
+        </section>
+        <section class="panel manipulator mode-page" aria-label="Robot arm" inert>
+          <video class="arm-water" muted playsinline loop preload="none" poster="../assets/triton/bow.webp" aria-hidden="true"></video>
+          <div class="arm-layout">
+            <div class="stick-control">
+              <div class="stick" id="grip" tabindex="0" role="group" aria-label="Wrist. Drag or use the arrow keys. Left and right roll the wrist, up and down pitch it."><div class="ticks"></div><div class="knob"></div></div>
+              <div class="stick-readouts">
+                <strong>Wrist</strong><span id="claw-reading"></span>
+                <label class="arm-slider">Claw opening <output id="opening-value" for="claw-opening">44%</output><input id="claw-opening" type="range" min="0" max="100" value="44" aria-label="Claw opening"></label>
+              </div>
+            </div>
+            <div class="arm-preview"><canvas id="arm" role="img" aria-label="Bow-mounted manipulator reaching forward from the submarine"></canvas></div>
+            <div class="stick-control">
+              <div class="stick" id="reach" tabindex="0" role="group" aria-label="Shoulder. Drag or use the arrow keys. Left and right slew the arm, up and down lift it."><div class="ticks"></div><div class="knob"></div></div>
+              <div class="stick-readouts">
+                <strong>Shoulder</strong><span id="arm-reading"></span>
+                <label class="arm-slider">Elbow bend <output id="elbow-value" for="elbow-angle">0°</output><input id="elbow-angle" type="range" min="-38" max="38" value="0" aria-label="Elbow bend adjustment"></label>
+              </div>
+            </div>
+          </div>
+          <div class="bow-capture" role="group" aria-label="Bow camera capture"></div>
+          <span class="bow-capture-status" role="status"></span>
+        </section>
+        <nav class="dock" aria-label="Touchscreen modes"></nav>
+        <div class="touch" aria-hidden="true"></div>
+      </div>
+    </div>
+    <button id="approach" type="button">Scroll to explore <span aria-hidden="true">↓</span></button>
+  </div>
+</main>
+<noscript>This interactive walkthrough requires JavaScript.</noscript>
+<script type="module" src="walkthrough.js"></script>
+</body>
+</html>
