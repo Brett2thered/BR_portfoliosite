@@ -267,8 +267,10 @@ async function checkFraming(page, terrain, label) {
         return Math.hypot(actual.x - expected.x, actual.y - expected.y);
       };
       samples.push({
-        frameError: Math.abs(frame.height - (frame.width * 1117) / 3456),
+        frameError: Math.abs(frame.height - (frame.width * 1145) / 3484),
         screenError: Math.abs(screen.height - (screen.width * 1117) / 3456),
+        bezel: [screen.left - frame.left, frame.right - screen.right,
+          screen.top - frame.top, frame.bottom - screen.bottom],
         mapError: Math.abs(map.height - (map.width * 1596) / 2792),
         targetError: anchorError('.waypoint', 1334.13, 463.57),
         vesselError: anchorError('.locator', 1181.5, 790.5),
@@ -279,6 +281,8 @@ async function checkFraming(page, terrain, label) {
     return samples;
   }, terrain);
   for (const sample of framing) {
+    assert.ok(Math.min(...sample.bezel) > 0 && Math.max(...sample.bezel) - Math.min(...sample.bezel) < 0.1,
+      `Expected an even bezel at ${label}, got ${sample.bezel.join(', ')}`);
     assert.ok(
       sample.frameError < 0.1 && sample.screenError < 0.1,
       'Physical screen proportions changed',
