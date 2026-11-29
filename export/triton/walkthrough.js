@@ -113,7 +113,7 @@ function measure() {
   const w = stage.clientWidth,
     h = stage.clientHeight;
   const portrait = w <= 680 && h > w;
-  const endW = Math.min(w, h * home.offsetWidth / home.offsetHeight);
+  const endW = Math.min(w * (portrait ? 0.94 : 0.88), h * 0.84 * home.offsetWidth / home.offsetHeight);
   const firstW = Math.min(w * (portrait ? 0.63 : 0.32), h * 0.98, endW * 0.67);
   dimensions = {
     h,
@@ -134,7 +134,6 @@ function layout() {
   const width = mix(firstW, endW, t);
   instrument.style.width = width + 'px';
   instrument.style.top = mix(h * (portrait ? 0.795 : 0.8), h * 0.5, t) + 'px';
-  glass.style.inset = (1 - t) * 0.8 + '%';
   glass.style.setProperty('--home-scale', parseFloat(getComputedStyle(glass).width) / home.offsetWidth);
   $('.intro').style.opacity = 1 - clamp(progress / 0.5);
   $('.intro').style.visibility = progress >= 0.55 ? 'hidden' : 'visible';

@@ -141,8 +141,11 @@ async function checkCaseStudyFrame(page, viewport) {
   await page.mouse.wheel(0, Math.ceil(viewport.height * 0.9));
   await cockpit.locator('#dive.landed').waitFor();
   const glass = await cockpit.locator('.glass').boundingBox();
-  assert.ok(Math.abs(glass.width - Math.min(bounds.width, bounds.height * 3456 / 1117)) < 1,
-    'The landed touchscreen must use the largest uncropped rectangle');
+  const housing = await cockpit.locator('.instrument').boundingBox();
+  assert.ok(housing.width > bounds.width * 0.8 && housing.width < bounds.width * 0.95,
+    'The enlarged display should leave reef visible on both sides');
+  assert.ok(glass.width < housing.width && glass.height < housing.height,
+    'The bezel should remain visible around the landed touchscreen');
   await page.locator('.project-footer').evaluate(el => el.scrollIntoView({ block: 'end' }));
   assert.ok(await page.locator('.project-footer').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight + 1),
     'Page scrolling must still reach the footer');
