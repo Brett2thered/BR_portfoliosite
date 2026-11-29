@@ -44,7 +44,7 @@ I gave air supply, cabin temperature and power a place on the diagnostics screen
 
 ## Try the cockpit
 
-Scroll inside the prototype to approach the touchscreen. Once it’s in view, choose an icon to explore the map, cameras, diagnostics or robot arm.
+Keep scrolling to approach the touchscreen. Then choose an icon to explore the map, cameras, diagnostics or robot arm.
 
 [Interactive Triton submarine cockpit](https://www.brett.red/triton/)
 

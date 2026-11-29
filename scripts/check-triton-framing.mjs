@@ -110,6 +110,44 @@ async function checkLandingAndGuide(page) {
   assert.equal(await page.locator('.stage > header, .stage > footer, #motion, #beat-number, #beat-name').count(), 0);
 }
 
+async function checkCaseStudyFrame(page, viewport) {
+  await page.setViewportSize(viewport);
+  await page.goto(new URL('/triton-submarines', url).href, { waitUntil: 'domcontentloaded' });
+  const figure = page.locator('.triton-prototype');
+  const frame = figure.locator('iframe');
+  await page.locator('.triton-prototype[data-preview]').waitFor({ state: 'attached' });
+  await page.evaluate(() => document.fonts.ready);
+  const cockpit = frame.contentFrame();
+  await figure.evaluate(el => scrollBy(0, el.getBoundingClientRect().top - innerHeight * 0.44));
+  await cockpit.locator('#dive.in-case-study').waitFor({ state: 'attached' });
+  await page.mouse.move(viewport.width / 2, viewport.height * 0.7);
+  // Wheel over the iframe while it is partly visible. The article must continue
+  // scrolling until the full reef is pinned, before the cockpit can land.
+  await page.mouse.wheel(0, Math.ceil(viewport.height * 0.48));
+  await page.waitForFunction(() => document.querySelector('.triton-sequence').getBoundingClientRect().top <= 0);
+  assert.equal(await cockpit.locator('#dive.landed').count(), 0);
+  await page.waitForFunction(() => !document.querySelector('.triton-prototype').hasAttribute('data-preview'));
+  await figure.locator('.project-video').evaluate(async el => {
+    await new Promise(requestAnimationFrame);
+    await Promise.all(el.getAnimations().map(animation => animation.finished));
+  });
+  const bounds = await frame.boundingBox();
+  const pageWidth = await page.evaluate(() => document.documentElement.clientWidth);
+  assert.ok(Math.abs(bounds.x) < 1 && Math.abs(bounds.y) < 1,
+    `Frame must meet the top-left viewport edge, got (${bounds.x}, ${bounds.y})`);
+  assert.ok(Math.abs(bounds.width - pageWidth) < 1 && Math.abs(bounds.height - viewport.height) < 1,
+    'Expanded reef must fill the browser frame');
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), pageWidth);
+  await page.mouse.wheel(0, Math.ceil(viewport.height * 0.9));
+  await cockpit.locator('#dive.landed').waitFor();
+  const glass = await cockpit.locator('.glass').boundingBox();
+  assert.ok(Math.abs(glass.width - Math.min(bounds.width, bounds.height * 3456 / 1117)) < 1,
+    'The landed touchscreen must use the largest uncropped rectangle');
+  await page.locator('.project-footer').evaluate(el => el.scrollIntoView({ block: 'end' }));
+  assert.ok(await page.locator('.project-footer').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight + 1),
+    'Page scrolling must still reach the footer');
+}
+
 async function checkMapZoom(page) {
   await selectView(page, 1, 'Enter');
   const zoom = page.locator('#zoom');
@@ -261,6 +299,8 @@ for (const engine of [chromium, webkit]) {
   const browser = await engine.launch();
   try {
     const page = await browser.newPage();
+    for (const viewport of [viewports[0], viewports[1]]) await checkCaseStudyFrame(page, viewport);
+    await page.setViewportSize(viewports[0]);
     await page.goto(url);
     // Keep the vessel stationary while we measure its registration to the terrain.
     await page.locator('.reef').evaluate((video) => video.pause());

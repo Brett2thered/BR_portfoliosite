@@ -7,7 +7,7 @@ button { cursor: pointer; border: 0; background: none }
 a { color: inherit; text-decoration: none }
 :focus-visible { outline: 2px solid #a8eaf0; outline-offset: 3px }
 #dive { height: 200vh; height: calc(100svh + 100lvh); }
-#dive.landed { height: auto; }
+#dive.landed, #dive.in-case-study { height: auto; }
 .stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; isolation: isolate; --view-duration: 280ms; --view-ease: cubic-bezier(.25,.72,.22,1); --view-motion: var(--view-duration) var(--view-ease); }
 .reef, .water-shade { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; }
 .reef { transform-origin: 50% 82%; }

@@ -15,10 +15,28 @@
   min-height: 0;
   object-fit: cover;
 }
+body { container-type: inline-size; }
 .triton-prototype { margin: 24px 0 0; }
-.triton-prototype .project-video { min-height: 380px; }
+.triton-sequence { height: 210dvh; }
+.triton-prototype .project-video {
+  position: sticky;
+  top: 0;
+  width: 100cqw;
+  height: 100dvh;
+  margin-inline: calc(50% - 50cqw);
+  border-radius: 0;
+  transform-origin: center top;
+}
+.triton-prototype[data-preview] .project-video {
+  transform: scale(var(--preview-scale, 1));
+  border-radius: 20px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .triton-prototype .project-video {
+    transition: transform 420ms cubic-bezier(.22,.68,.18,1), border-radius 420ms ease-out;
+  }
+}
 @media (max-width: 700px) {
   .triton-camera-study { margin-top: 32px; }
   .triton-camera-pair { grid-template-columns: 1fr 1fr; aspect-ratio: 2; border-radius: 10px; }
-  .triton-prototype .project-video { min-height: clamp(380px, 68svh, 540px); }
 }

@@ -37,6 +37,9 @@ const mix = (a, b, t) => a + (b - a) * t;
 const smooth = (v) => v * v * (3 - 2 * v);
 const cockpitLanding = 0.9;
 const dive = $('#dive');
+const articleSequence = window.frameElement?.closest('.triton-sequence');
+const scrollWindow = articleSequence ? window.parent : window;
+dive.classList.toggle('in-case-study', Boolean(articleSequence));
 const approachButton = $('#approach');
 let landed = false;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -66,7 +69,10 @@ names.forEach((name, index) => {
   button.title = name;
   button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + icons[index] + '</svg>';
   button.addEventListener('click', () => {
-    if (!landed) landCockpit();
+    if (!landed) {
+      if (articleSequence) approach('instant');
+      landCockpit();
+    }
     if (index !== beat) enter(index, performance.now());
     schedule();
   });
@@ -81,9 +87,11 @@ function landCockpit() {
   dirty = true;
 }
 
-approachButton.addEventListener('click', () => {
-  window.scrollTo({ top: Math.ceil(cockpitLanding * dimensions.h), behavior: paused ? 'instant' : 'smooth' });
-});
+function approach(behavior) {
+  const start = articleSequence ? scrollWindow.scrollY + articleSequence.getBoundingClientRect().top : 0;
+  scrollWindow.scrollTo({ top: Math.ceil(start + cockpitLanding * dimensions.h), behavior });
+}
+approachButton.addEventListener('click', () => approach(paused ? 'instant' : 'smooth'));
 function motion(value) {
   paused = value;
   stage.classList.toggle('paused', paused);
@@ -105,7 +113,7 @@ function measure() {
   const w = stage.clientWidth,
     h = stage.clientHeight;
   const portrait = w <= 680 && h > w;
-  const endW = Math.min(w * (portrait ? 0.95 : 0.89), 1500, h * (portrait ? 2 : 2.65));
+  const endW = Math.min(w, h * home.offsetWidth / home.offsetHeight);
   const firstW = Math.min(w * (portrait ? 0.63 : 0.32), h * 0.98, endW * 0.67);
   dimensions = {
     h,
@@ -119,12 +127,14 @@ function measure() {
 new ResizeObserver(measure).observe(stage);
 function layout() {
   const { h, firstW, endW, portrait } = dimensions;
-  if (!landed && scrollY >= (paused ? 0.55 : cockpitLanding) * h - 1) landCockpit();
-  const progress = landed ? cockpitLanding : clamp(scrollY / h, 0, cockpitLanding);
+  const distance = articleSequence ? -articleSequence.getBoundingClientRect().top : scrollY;
+  if (!landed && distance >= (paused ? 0.55 : cockpitLanding) * h - 1) landCockpit();
+  const progress = landed ? cockpitLanding : clamp(distance / h, 0, cockpitLanding);
   const t = landed ? 1 : paused ? 0 : smooth(clamp((progress - 0.12) / (cockpitLanding - 0.12)));
   const width = mix(firstW, endW, t);
   instrument.style.width = width + 'px';
-  instrument.style.top = mix(h * (portrait ? 0.795 : 0.8), h * 0.505, t) + 'px';
+  instrument.style.top = mix(h * (portrait ? 0.795 : 0.8), h * 0.5, t) + 'px';
+  glass.style.inset = (1 - t) * 0.8 + '%';
   glass.style.setProperty('--home-scale', parseFloat(getComputedStyle(glass).width) / home.offsetWidth);
   $('.intro').style.opacity = 1 - clamp(progress / 0.5);
   $('.intro').style.visibility = progress >= 0.55 ? 'hidden' : 'visible';
@@ -421,7 +431,7 @@ function render(time) {
 function schedule() {
   if (!frame) frame = requestAnimationFrame(render);
 }
-window.addEventListener(
+scrollWindow.addEventListener(
   'scroll',
   () => {
     dirty = true;
