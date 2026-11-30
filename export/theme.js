@@ -22,7 +22,7 @@
     { id: 10, name: 'Hack',               framerName: 'Hack' },
     { id: 11, name: 'Stat: $127.7m',      framerName: 'Stats Card' },
     { id: 12, name: 'Ref: Nir Eyal',      chip: 'Reference', body: 'Nir Eyal' },
-    { id: 13, name: 'Ref: Generic',       framerName: 'Reference Card' },
+    { id: 13, name: 'Ref: Scott Snibbe',  chip: 'Reference', body: 'Scott Snibbe' },
     { id: 14, name: 'Levels',             framerName: 'Levels' },
     { id: 15, name: 'Triton Sub',         framerName: 'Triton Player' },
     { id: 16, name: 'Resident Designer',  framerName: 'Resident Designer Video' },

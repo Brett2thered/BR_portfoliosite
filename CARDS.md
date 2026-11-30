@@ -64,7 +64,7 @@ Numbering is reading order: Column 1 top→bottom, then Column 2, then Column 3.
 | 12 | **Stats Card** | Stats | — | — | Stat: "$127.7 million collectively raised by teams I’ve helped found, build and grow with" |
 | 13 | **Meta** | Work | fb.html | `img_9.gif` | Meta / Facebook |
 | 14 | **Reference Card** | Reference | nirandfar.com | `img_12.png` | Testimonial — **Nir Eyal** |
-| 15 | **Reference Card** | Reference | — | — | Testimonial — **Scott Snibbe** |
+| 15 | **Reference Card** | Reference | linkedin.com/in/snibbe/ | `scott-snibbe.webp` | Testimonial — **Scott Snibbe** |
 | 16 | **Hack** | Hack | — | `img_10.png` | Hackathon |
 | 17 | **Levels** | Wearable | levels.html | `img_13.png` | ⚠️ Duplicate of #10 (same name/link/cover) |
 | 18 | **Resident Designer Video** | Social | — | (video) | "Resident Designer" video |

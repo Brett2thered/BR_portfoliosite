@@ -300,8 +300,7 @@ a[data-framer-name="Intel"] {
 
    We override size + alignment + line-height but deliberately LEAVE font-weight
    alone, so Framer's existing weights survive: quote bodies stay regular (400)
-   and attribution names stay bold (800) — including "Scott Snibbe", who shares
-   a text container with his quote. Chips ("Hello"/"Reference"/"Stats") are
+   and attribution names stay bold (800). Chips ("Hello"/"Reference"/"Stats") are
    excluded via :not() so the frosted pills are untouched. Two explicit
    exception follows: the Brett intro drops 800 -> 400 to match the quote
    bodies. Native stats are styled separately in stats-cards.css.
