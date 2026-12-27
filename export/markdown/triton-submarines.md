@@ -54,4 +54,4 @@ Owner’s cockpit · Interactive prototype [Open prototype](https://www.brett.re
 
 ---
 
-[About Brett Red](https://www.brett.red/about) · [All projects](https://www.brett.red/about#selected-work)
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)

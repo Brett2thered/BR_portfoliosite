@@ -47,7 +47,7 @@ for (const [engine, type] of Object.entries({chromium, webkit})) {
       await link.focus();
       await page.waitForFunction(() => Number(getComputedStyle(document.querySelector('.br-medicare-studio')).opacity) > .99);
       await link.press('Enter');
-      await page.waitForURL(`${base}/medicare.html`);
+      await page.waitForURL(`${base}/medicare`);
       assert.ok((await page.locator('main').innerText()).includes('National Design Studio'));
       console.log(`${engine} ${width}px: clean card, studio hover/focus, unchanged bounds, paused hidden motion and native project navigation passed`);
       await page.close();
@@ -58,7 +58,7 @@ for (const [engine, type] of Object.entries({chromium, webkit})) {
     await touchLink.scrollIntoViewIfNeeded();
     assert.equal(await touch.locator('.br-medicare-studio').evaluate((el) => Number(getComputedStyle(el).opacity)), 0);
     await touchLink.tap();
-    await touch.waitForURL(`${base}/medicare.html`);
+    await touch.waitForURL(`${base}/medicare`);
     await touch.close();
     const reduced = await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
     await reduced.goto(`${base}/?preview=nds#medicare`,{waitUntil:'domcontentloaded'});

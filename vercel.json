@@ -1,178 +1,1592 @@
 {
-  "headers": [
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "export",
+  "routes": [
     {
-      "source": "/",
-      "headers": [
+      "src": "^/index\\.html\\.bak$",
+      "headers": {
+        "Location": "/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/index\\.html\\.prehover$",
+      "headers": {
+        "Location": "/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^(?:/(.*))$",
+      "headers": {
+        "Location": "https://www.brett.red/$1"
+      },
+      "status": 308,
+      "has": [
         {
-          "key": "Link",
-          "value": "</sitemap.xml>; rel=\"index\"; type=\"application/xml\""
-        },
-        {
-          "key": "Vary",
-          "value": "Accept"
+          "type": "host",
+          "value": "brettred.com"
         }
       ]
     },
     {
-      "source": "/mindos.md",
-      "headers": [
+      "src": "^(?:/(.*))$",
+      "headers": {
+        "Location": "https://www.brett.red/$1"
+      },
+      "status": 308,
+      "has": [
         {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
+          "type": "host",
+          "value": "www.brettred.com"
         }
       ]
     },
     {
-      "source": "/orbi.md",
-      "headers": [
+      "src": "^(?:/(.*))$",
+      "headers": {
+        "Location": "https://www.brett.red/$1"
+      },
+      "status": 308,
+      "has": [
         {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
+          "type": "host",
+          "value": "brett.red"
         }
       ]
     },
     {
-      "source": "/triton-submarines",
-      "headers": [
-        {
-          "key": "Vary",
-          "value": "Accept"
-        },
-        {
-          "key": "Link",
-          "value": "</triton-submarines.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\""
-        }
-      ]
+      "src": "^/api/home-markdown$",
+      "headers": {
+        "Location": "/index.md"
+      },
+      "status": 308
     },
     {
-      "source": "/triton-submarines",
+      "src": "^/arya-2$",
+      "headers": {
+        "Location": "/arya"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/arya-2\\.html$",
+      "headers": {
+        "Location": "/arya"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/arya-2/$",
+      "headers": {
+        "Location": "/arya"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/arya-2\\.md$",
+      "headers": {
+        "Location": "/arya.md"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/markdown/arya-2\\.md$",
+      "headers": {
+        "Location": "/arya.md"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/index\\.html$",
+      "headers": {
+        "Location": "/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/about\\.html$",
+      "headers": {
+        "Location": "/about"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/about/$",
+      "headers": {
+        "Location": "/about"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/ai-product-design\\.html$",
+      "headers": {
+        "Location": "/ai-product-design"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/ai-product-design/$",
+      "headers": {
+        "Location": "/ai-product-design"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/anchormaps\\.html$",
+      "headers": {
+        "Location": "/anchormaps"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/anchormaps/$",
+      "headers": {
+        "Location": "/anchormaps"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/anthem\\.html$",
+      "headers": {
+        "Location": "/anthem"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/anthem/$",
+      "headers": {
+        "Location": "/anthem"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/arya\\.html$",
+      "headers": {
+        "Location": "/arya"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/arya/$",
+      "headers": {
+        "Location": "/arya"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendly\\.html$",
+      "headers": {
+        "Location": "/calendly"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendly/$",
+      "headers": {
+        "Location": "/calendly"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/design-engineering\\.html$",
+      "headers": {
+        "Location": "/design-engineering"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/design-engineering/$",
+      "headers": {
+        "Location": "/design-engineering"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/doc-ai\\.html$",
+      "headers": {
+        "Location": "/doc-ai"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/doc-ai/$",
+      "headers": {
+        "Location": "/doc-ai"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/fb\\.html$",
+      "headers": {
+        "Location": "/fb"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/fb/$",
+      "headers": {
+        "Location": "/fb"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/intel\\.html$",
+      "headers": {
+        "Location": "/intel"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/intel/$",
+      "headers": {
+        "Location": "/intel"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/layer1\\.html$",
+      "headers": {
+        "Location": "/layer1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/layer1/$",
+      "headers": {
+        "Location": "/layer1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/levels\\.html$",
+      "headers": {
+        "Location": "/levels"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/levels/$",
+      "headers": {
+        "Location": "/levels"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/medicare\\.html$",
+      "headers": {
+        "Location": "/medicare"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/medicare/$",
+      "headers": {
+        "Location": "/medicare"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/mindos\\.html$",
+      "headers": {
+        "Location": "/mindos"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/mindos/$",
+      "headers": {
+        "Location": "/mindos"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/navdy\\.html$",
+      "headers": {
+        "Location": "/navdy"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/navdy/$",
+      "headers": {
+        "Location": "/navdy"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/orbi\\.html$",
+      "headers": {
+        "Location": "/orbi"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/orbi/$",
+      "headers": {
+        "Location": "/orbi"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/triton-submarines\\.html$",
+      "headers": {
+        "Location": "/triton-submarines"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/triton-submarines/$",
+      "headers": {
+        "Location": "/triton-submarines"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "890",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
       "has": [
         {
           "type": "header",
           "key": "accept",
           "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
         }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        },
-        {
-          "key": "X-Markdown-Tokens",
-          "value": "817"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        }
       ]
     },
     {
-      "source": "/triton-submarines.md",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        },
-        {
-          "key": "X-Markdown-Tokens",
-          "value": "817"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        }
-      ]
+      "src": "^/index\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "890",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
     },
     {
-      "source": "/markdown/triton-submarines.md",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        },
-        {
-          "key": "X-Markdown-Tokens",
-          "value": "817"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        }
-      ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": ".*text/markdown.*"
-        }
-      ],
-      "destination": "/api/home-markdown"
+      "src": "^/markdown/index\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "890",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
     },
     {
-      "source": "/anthem",
-      "destination": "/anthem.html"
+      "src": "^/about$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</about.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
     },
     {
-      "source": "/intel",
-      "destination": "/intel.html"
-    },
-    {
-      "source": "/medicare",
-      "destination": "/medicare.html"
-    },
-    {
-      "source": "/mindos",
-      "destination": "/mindos.html"
-    },
-    {
-      "source": "/mindos.md",
-      "destination": "/markdown/mindos.md"
-    },
-    {
-      "source": "/orbi",
-      "destination": "/orbi.html"
-    },
-    {
-      "source": "/orbi.md",
-      "destination": "/markdown/orbi.md"
-    },
-    {
-      "source": "/triton-submarines",
+      "src": "^/about$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "479",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
       "has": [
         {
           "type": "header",
           "key": "accept",
           "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
         }
-      ],
-      "destination": "/markdown/triton-submarines.md"
+      ]
     },
     {
-      "source": "/triton-submarines.md",
-      "destination": "/markdown/triton-submarines.md"
+      "src": "^/about\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "479",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
     },
     {
-      "source": "/triton-submarines",
-      "destination": "/triton-submarines.html"
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/triton-submarines.html",
-      "destination": "/triton-submarines",
-      "permanent": true
+      "src": "^/markdown/about\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "479",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
     },
     {
-      "source": "/triton-submarines/",
-      "destination": "/triton-submarines",
-      "permanent": true
+      "src": "^/ai-product-design$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</ai-product-design.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/ai-product-design$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "501",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/ai-product-design\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "501",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/ai-product-design\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "501",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/anchormaps$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</anchormaps.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/anchormaps$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "255",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/anchormaps\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "255",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/anchormaps\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "255",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/anthem$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</anthem.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/anthem$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "381",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/anthem\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "381",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/anthem\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "381",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/arya$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</arya.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/arya$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "278",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/arya\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "278",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/arya\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "278",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/calendly$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</calendly.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/calendly$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "171",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/calendly\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "171",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/calendly\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "171",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/design-engineering$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</design-engineering.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/design-engineering$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "521",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/design-engineering\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "521",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/design-engineering\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "521",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/doc-ai$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</doc-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/doc-ai$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "328",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/doc-ai\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "328",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/doc-ai\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "328",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/fb$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</fb.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/fb$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "370",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/fb\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "370",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/fb\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "370",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/intel$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</intel.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/intel$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "999",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/intel\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "999",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/intel\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "999",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/layer1$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</layer1.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/layer1$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "265",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/layer1\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "265",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/layer1\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "265",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/levels$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</levels.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/levels$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "357",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/levels\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "357",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/levels\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "357",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/medicare$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</medicare.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/medicare$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "864",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/medicare\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "864",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/medicare\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "864",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/mindos$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</mindos.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/mindos$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "883",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/mindos\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "883",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/mindos\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "883",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/navdy$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</navdy.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/navdy$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "132",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/navdy\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "132",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/navdy\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "132",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/orbi$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</orbi.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/orbi$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "569",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/orbi\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "569",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/orbi\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "569",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/triton-submarines$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</triton-submarines.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"index\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/triton-submarines$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "823",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/triton-submarines\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "823",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/markdown/triton-submarines\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "X-Markdown-Tokens": "823",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/old-home$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/old-home\\.html$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/page$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/page\\.html$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/page-2$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/page-2\\.html$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/llms\\.txt$",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/llms-full\\.txt$",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/robots\\.txt$",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/sitemap\\.xml$",
+      "headers": {
+        "Content-Type": "application/xml; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/prototypes(?:/(.*))$",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/$",
+      "dest": "/markdown/index.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/about$",
+      "dest": "/markdown/about.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/ai-product-design$",
+      "dest": "/markdown/ai-product-design.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/anchormaps$",
+      "dest": "/markdown/anchormaps.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/anthem$",
+      "dest": "/markdown/anthem.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/arya$",
+      "dest": "/markdown/arya.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/calendly$",
+      "dest": "/markdown/calendly.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/design-engineering$",
+      "dest": "/markdown/design-engineering.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/doc-ai$",
+      "dest": "/markdown/doc-ai.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/fb$",
+      "dest": "/markdown/fb.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/intel$",
+      "dest": "/markdown/intel.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/layer1$",
+      "dest": "/markdown/layer1.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/levels$",
+      "dest": "/markdown/levels.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/medicare$",
+      "dest": "/markdown/medicare.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/mindos$",
+      "dest": "/markdown/mindos.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/navdy$",
+      "dest": "/markdown/navdy.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/orbi$",
+      "dest": "/markdown/orbi.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/triton-submarines$",
+      "dest": "/markdown/triton-submarines.md",
+      "check": true,
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:^|.*,\\s*)text/markdown(?:\\s*;\\s*q=(?:1(?:\\.0{1,3})?|0\\.(?:[1-9][0-9]{0,2}|0[1-9][0-9]?|00[1-9])))?\\s*(?:,.*)?$"
+        }
+      ]
+    },
+    {
+      "src": "^/index\\.md$",
+      "dest": "/markdown/index.md",
+      "check": true
+    },
+    {
+      "src": "^/about\\.md$",
+      "dest": "/markdown/about.md",
+      "check": true
+    },
+    {
+      "src": "^/ai-product-design\\.md$",
+      "dest": "/markdown/ai-product-design.md",
+      "check": true
+    },
+    {
+      "src": "^/anchormaps\\.md$",
+      "dest": "/markdown/anchormaps.md",
+      "check": true
+    },
+    {
+      "src": "^/anthem\\.md$",
+      "dest": "/markdown/anthem.md",
+      "check": true
+    },
+    {
+      "src": "^/arya\\.md$",
+      "dest": "/markdown/arya.md",
+      "check": true
+    },
+    {
+      "src": "^/calendly\\.md$",
+      "dest": "/markdown/calendly.md",
+      "check": true
+    },
+    {
+      "src": "^/design-engineering\\.md$",
+      "dest": "/markdown/design-engineering.md",
+      "check": true
+    },
+    {
+      "src": "^/doc-ai\\.md$",
+      "dest": "/markdown/doc-ai.md",
+      "check": true
+    },
+    {
+      "src": "^/fb\\.md$",
+      "dest": "/markdown/fb.md",
+      "check": true
+    },
+    {
+      "src": "^/intel\\.md$",
+      "dest": "/markdown/intel.md",
+      "check": true
+    },
+    {
+      "src": "^/layer1\\.md$",
+      "dest": "/markdown/layer1.md",
+      "check": true
+    },
+    {
+      "src": "^/levels\\.md$",
+      "dest": "/markdown/levels.md",
+      "check": true
+    },
+    {
+      "src": "^/medicare\\.md$",
+      "dest": "/markdown/medicare.md",
+      "check": true
+    },
+    {
+      "src": "^/mindos\\.md$",
+      "dest": "/markdown/mindos.md",
+      "check": true
+    },
+    {
+      "src": "^/navdy\\.md$",
+      "dest": "/markdown/navdy.md",
+      "check": true
+    },
+    {
+      "src": "^/orbi\\.md$",
+      "dest": "/markdown/orbi.md",
+      "check": true
+    },
+    {
+      "src": "^/triton-submarines\\.md$",
+      "dest": "/markdown/triton-submarines.md",
+      "check": true
+    },
+    {
+      "src": "^/about$",
+      "dest": "/about.html",
+      "check": true
+    },
+    {
+      "src": "^/ai-product-design$",
+      "dest": "/ai-product-design.html",
+      "check": true
+    },
+    {
+      "src": "^/anchormaps$",
+      "dest": "/anchormaps.html",
+      "check": true
+    },
+    {
+      "src": "^/anthem$",
+      "dest": "/anthem.html",
+      "check": true
+    },
+    {
+      "src": "^/arya$",
+      "dest": "/arya.html",
+      "check": true
+    },
+    {
+      "src": "^/calendly$",
+      "dest": "/calendly.html",
+      "check": true
+    },
+    {
+      "src": "^/design-engineering$",
+      "dest": "/design-engineering.html",
+      "check": true
+    },
+    {
+      "src": "^/doc-ai$",
+      "dest": "/doc-ai.html",
+      "check": true
+    },
+    {
+      "src": "^/fb$",
+      "dest": "/fb.html",
+      "check": true
+    },
+    {
+      "src": "^/intel$",
+      "dest": "/intel.html",
+      "check": true
+    },
+    {
+      "src": "^/layer1$",
+      "dest": "/layer1.html",
+      "check": true
+    },
+    {
+      "src": "^/levels$",
+      "dest": "/levels.html",
+      "check": true
+    },
+    {
+      "src": "^/medicare$",
+      "dest": "/medicare.html",
+      "check": true
+    },
+    {
+      "src": "^/mindos$",
+      "dest": "/mindos.html",
+      "check": true
+    },
+    {
+      "src": "^/navdy$",
+      "dest": "/navdy.html",
+      "check": true
+    },
+    {
+      "src": "^/orbi$",
+      "dest": "/orbi.html",
+      "check": true
+    },
+    {
+      "src": "^/triton-submarines$",
+      "dest": "/triton-submarines.html",
+      "check": true
+    },
+    {
+      "src": "^/old-home$",
+      "dest": "/old-home.html",
+      "check": true
+    },
+    {
+      "src": "^/page$",
+      "dest": "/page.html",
+      "check": true
+    },
+    {
+      "src": "^/page-2$",
+      "dest": "/page-2.html",
+      "check": true
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }

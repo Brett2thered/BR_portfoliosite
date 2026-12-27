@@ -12,7 +12,7 @@ const embed = 'https://www.loom.com/embed/1df91cef93a14400bb9632d85c245474';
 await mkdir(output, { recursive: true });
 assert.ok((await readFile(new URL('../export/sitemap.xml', import.meta.url), 'utf8')).includes('<loc>https://www.brett.red/anthem</loc>'));
 const deployment = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
-assert.ok(deployment.rewrites.some((route) => route.source === '/anthem' && route.destination === '/anthem.html'));
+assert.ok(deployment.routes.some((route) => route.src && new RegExp(route.src).test('/anthem') && route.dest === '/anthem.html'));
 
 for (const [engine, type] of Object.entries({ chromium, webkit })) {
   const browser = await type.launch();
@@ -21,7 +21,7 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
       const context = await browser.newContext({ viewport: { width, height: 1000 }, isMobile: width < 700, hasTouch: width < 700 });
       const page = await context.newPage();
       const errors = [];
-      page.on('pageerror', (error) => { if (page.url().includes('/anthem.html')) errors.push(error.message); });
+      page.on('pageerror', (error) => { if (new URL(page.url()).pathname === '/anthem') errors.push(error.message); });
       // The homepage contains unrelated third-party players. This test owns
       // the Loom fixture below, not Vimeo's cross-origin runtime or uptime.
       await page.route('**/*', (route) => route.request().resourceType() === 'document' && route.request().frame().parentFrame()
@@ -35,7 +35,7 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
       await page.goto(base, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(() => window.__brTheme && document.querySelector('[data-br-id="25"]'));
       const card = page.locator('a[data-framer-name="Anthem"]');
-      assert.equal(await card.getAttribute('href'), 'anthem.html');
+      assert.equal(await card.getAttribute('href'), '/anthem');
       assert.notEqual(await card.getAttribute('target'), '_blank');
       assert.equal(await card.evaluate((el) => getComputedStyle(el).textDecorationLine), 'none');
       assert.equal(await page.locator('[data-br-id]').evaluateAll((cards) => cards.filter((el) => el.getBoundingClientRect().width && el.getBoundingClientRect().height).length), 28);
@@ -46,7 +46,7 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
         await card.focus();
         await card.press('Enter');
       } else await card.click({ position: { x: 30, y: 30 } });
-      await page.waitForURL(`${base}/anthem.html`, { waitUntil: 'commit' });
+      await page.waitForURL(`${base}/anthem`, { waitUntil: 'commit' });
       await page.waitForSelector('h1');
       assert.equal(await page.locator('h1').innerText(), 'Anthem');
       assert.deepEqual(await page.locator('h2').allTextContents(), ['Overview', 'Approach']);

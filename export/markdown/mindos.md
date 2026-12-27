@@ -70,4 +70,4 @@ TEDxSanFrancisco · 2016[Watch on YouTube ↗](https://www.youtube.com/watch?v=y
 
 ---
 
-[About Brett Red](https://www.brett.red/about) · [All projects](https://www.brett.red/about#selected-work)
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)

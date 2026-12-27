@@ -13,7 +13,7 @@ assert.equal(assets.length, 4);
 assert.ok(assets.reduce((sum, asset) => sum + asset.videoBytes, 0) < 3 * 1048576, 'Do not ship the huge source GIFs');
 for (const asset of assets) assert.equal((await stat(new URL('../export/assets/intel/' + asset.video, import.meta.url))).size, asset.videoBytes);
 assert.ok((await readFile(new URL('../export/sitemap.xml', import.meta.url), 'utf8')).includes('<loc>https://www.brett.red/intel</loc>'));
-assert.ok(JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8')).rewrites.some((route) => route.source === '/intel' && route.destination === '/intel.html'));
+assert.ok(JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8')).routes.some((route) => route.src && new RegExp(route.src).test('/intel') && route.dest === '/intel.html'));
 
 for (const [engine, type] of Object.entries({ chromium, webkit })) {
   const browser = await type.launch();
@@ -23,17 +23,17 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
         recordVideo: width === 420 ? { dir: output, size: { width, height: 1000 } } : undefined });
       const page = await context.newPage();
       const errors = [];
-      page.on('pageerror', (error) => { if (page.url().includes('/intel.html')) errors.push(error.message); });
+      page.on('pageerror', (error) => { if (new URL(page.url()).pathname === '/intel') errors.push(error.message); });
       await page.route('**/*', (route) => route.request().resourceType() === 'document' && route.request().frame().parentFrame()
         ? route.fulfill({ contentType: 'text/html', body: '<!doctype html><body></body>' }) : route.continue().catch(() => {}));
       await page.goto(base, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(() => window.__brTheme && document.querySelector('[data-br-id="6"]'));
       const card = page.locator('a[data-framer-name="Intel"]');
-      assert.equal(await card.getAttribute('href'), 'intel.html');
+      assert.equal(await card.getAttribute('href'), '/intel');
       assert.notEqual(await card.getAttribute('target'), '_blank');
       assert.equal(await card.evaluate((el) => getComputedStyle(el).textDecorationLine), 'none');
       assert.equal(await page.locator('[data-br-id]').evaluateAll((items) => items.filter((el) => el.offsetWidth && el.offsetHeight).length), 28);
-      assert.equal(await page.locator('a[data-framer-name="Anthem"]').getAttribute('href'), 'anthem.html');
+      assert.equal(await page.locator('a[data-framer-name="Anthem"]').getAttribute('href'), '/anthem');
       await card.scrollIntoViewIfNeeded();
       const cover = card.locator('video');
       assert.equal(await cover.count(), 1, 'The Intel cover needs its animated preview');
@@ -49,7 +49,7 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
       if (width === 420) await card.screenshot({ path: join(output, `${engine}-intel-cover.png`) });
       if (width === 768) { await card.focus(); await card.press('Enter'); }
       else await card.click({ position: { x: 30, y: 30 } });
-      await page.waitForURL(`${base}/intel.html`, { waitUntil: 'commit' });
+      await page.waitForURL(`${base}/intel`, { waitUntil: 'commit' });
       await page.waitForSelector('h1');
       assert.equal(await page.locator('h1').innerText(), 'Intel');
       assert.ok((await page.locator('main').innerText()).includes('The campaign was a success.'));

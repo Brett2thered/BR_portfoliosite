@@ -3,14 +3,21 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run test:seo",
+    "test:seo": "node scripts/check-seo.mjs",
+    "test:seo-live": "node scripts/check-seo-live.mjs",
+    "test:seo-http": "node scripts/check-seo-http.mjs",
+    "test:seo-browser": "node scripts/check-seo-browser.mjs",
+    "test:seo-idempotency": "node scripts/check-seo-idempotency.mjs",
+    "seo": "node scripts/build-seo.mjs",
+    "build": "npm run prepublishOnly",
     "test:ascii": "node scripts/check-ascii-loaders.mjs",
     "test:ascii-colors": "node scripts/check-ascii-colors.mjs",
     "test:spacing": "node scripts/check-column-spacing.mjs",
     "test:stats": "node scripts/check-stats-cards.mjs",
     "test:responsive-layout": "node scripts/check-responsive-layout.mjs",
-    "test:mobile-spacing": "node scripts/check-mobile-spacing.mjs",
     "test:triton-framing": "node scripts/check-triton-framing.mjs",
+    "test:mobile-spacing": "node scripts/check-mobile-spacing.mjs",
     "stats-cards": "node scripts/build-stats-cards.mjs",
     "test:anthem": "node scripts/check-anthem-page.mjs",
     "test:intel": "node scripts/check-intel-page.mjs",
@@ -22,13 +29,13 @@
     "medicare-card": "node scripts/build-medicare-card.mjs",
     "medicare-prototype": "node scripts/build-medicare-prototype.mjs",
     "intel-assets": "node scripts/build-intel-assets.mjs",
-    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory export",
+    "preview": "node --watch scripts/preview-server.mjs",
     "analytics": "node scripts/inject-ga.mjs",
     "card-links": "node scripts/inject-card-links.mjs",
     "sitemap": "node scripts/generate-sitemap.mjs",
     "ascii-assets": "node scripts/build-ascii-assets.mjs",
     "media-posters": "node scripts/build-media-posters.mjs",
-    "prepublishOnly": "npm run stats-cards && npm run medicare-card && npm run analytics && npm run card-links && npm run ascii-assets && npm run media-loaders && npm run sitemap",
+    "prepublishOnly": "npm run stats-cards && npm run medicare-card && npm run analytics && npm run card-links && npm run ascii-assets && npm run media-loaders && npm run seo && npm run sitemap && npm run test:seo",
     "media-loaders": "node scripts/inject-media-loaders.mjs"
   },
   "keywords": [],
@@ -37,5 +44,15 @@
   "description": "",
   "dependencies": {
     "playwright": "^1.59.1"
+  },
+  "overrides": {
+    "@vercel/routing-utils": {
+      "path-to-regexp": "6.3.0"
+    }
+  },
+  "devDependencies": {
+    "@vercel/routing-utils": "^6.6.1",
+    "cheerio": "^1.2.0",
+    "turndown": "^7.2.4"
   }
 }

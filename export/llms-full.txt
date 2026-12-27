@@ -1,0 +1,918 @@
+# Brett Red | Product Design Leader & Design Engineer
+
+Brett Red is a product design leader and design engineer working on AI search, healthcare and spatial interfaces. Explore his prototypes and case studies.
+
+Canonical: https://www.brett.red/
+
+---
+
+Hello
+
+# I’m Brett Red, a hands on product design leader with a mission in life to Improve the human experience.
+
+[Anchor Maps on the App Store](https://apps.apple.com/us/app/anchor-maps/id1523798397)
+
+[Brett Red — introduction](https://player.vimeo.com/video/757828085?h=0a7d1bc6ef&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=0&loop=1)
+
+[
+
+Reference
+
+Abdullah
+
+Brett is an extremely talented designer. And I've had the opportunity to work with him, and to learn a great deal from him as well. Very good at running and leading a design team, as well as bring out the best in the talent that he is surrounded by.
+
+](https://www.linkedin.com/in/mrshakur/)
+
+[Arya Works](https://www.aryahealth.ai/)
+
+[Read the Intel energy-saving animation project](https://www.brett.red/intel)
+
+[Watch the Navdy video on YouTube (opens in a new tab)](https://youtu.be/pKL4PJICS40?si=51z_0Nj5QPSR0pb-)
+
+Stats
+
+## Designer ranking
+
+1%
+
+I was ranked in the top 1% of designers by AngelList (Wellfound).
+
+[Healthcare Meet your
+Medicare.](https://www.brett.red/medicare)
+
+[Orbi, a body for AI. Read the project story.](https://www.brett.red/orbi)
+
+[Facebook Building 8 — Sequoia prototype](https://www.brett.red/fb)
+
+Hack
+
+Stats
+
+## Capital raised
+
+$127.7 m
+
+Teams I've helped found, build and grow with have raised a collective $127.7 million. Tapulous, Navdy, Wonder Workshop, Levels Health, Landbase, Patchowkrs and more.
+
+[
+
+Reference
+
+Nir Eyal
+
+Brett is a high caliber creative who practices his craft with an understanding of user psychology. He has utilized the Hooked Model for building habit-forming products since I first released it. He brings amazing energy and ideas to every product he touches and I feel privileged to have had the opportunity to work with him early in his career. I have no doubt the world will be seeing a lot more from Brett.
+
+](https://www.nirandfar.com/)
+
+[
+
+Reference
+
+Scott Snibbe
+
+Creative, joyful, and hard-working, I loved working with Brett on design for apps and AR prototypes.
+
+](https://www.linkedin.com/in/snibbe/)
+
+[1PRM AI](https://www.1prm.ai/)
+
+[Levels Health — wearable interaction design](https://www.brett.red/levels)
+
+[Explore the Triton Submarines project](https://www.brett.red/triton-submarines)
+
+Social
+
+RESIDENT
+
+DESIGNER
+
+[patchworks](https://www.patchworks.co/)
+
+[Doc.ai — healthcare product design](https://www.brett.red/doc-ai)
+
+[Cloud People](https://confident-article-208320.framer.app/)
+
+Hello
+
+[Image: MindOS](https://www.brett.red/assets/mindos/logo.svg)
+
+Ideas, in every dimension.
+
+[Image: TEDx](https://www.brett.red/assets/img_19.png)
+
+San Francisco · 2016
+
+Stats
+
+## App Store rating
+
+4.9
+
+I designed and led the highest-ranked AR app in the Apple App Store.
+
+[
+
+Reference
+
+Ted Goldstien
+
+Brett is an outstanding Product Designer. He is a creative inventor and ranks among the best user experience people I have worked with at Apple and elsewhere.
+
+](https://www.linkedin.com/in/tedgoldstein)
+
+[Read the Anthem Health OS project](https://www.brett.red/anthem)
+
+[Explore Dash at Wonder Workshop (opens in a new tab)](https://www.makewonder.com/dash/)
+
+THANK YOU
+
+FOR YOUR TIME
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# About Brett Red | Product Design Leader
+
+Brett Red designs AI products and healthcare experiences, from personal search at Layer1 to Medicare signup. Explore his work and references.
+
+Canonical: https://www.brett.red/about
+
+---
+
+[Brett Red](https://www.brett.red/) Field note / 01
+
+Product design leadership
+
+# Make the human experience better.
+
+Brett Red is a **product design leader and design engineer** working on AI search, healthcare and spatial interfaces.
+
+* * *
+
+The work
+
+## From search to signup
+
+At Layer1, Brett designed a way to search personal records and check the evidence behind an answer. With the National Design Studio, he helped turn a 35-step Medicare signup flow into five questions.
+
+His prototyping work includes Anchor Maps, a way to leave digital notes in physical spaces, and Sequoia, a shared projection interface at Facebook Building 8.
+
+Portfolio signals
+
+**Focus** Product design leadership, interaction design, prototyping, and human-centered systems.
+
+**Team fundraising** Teams Brett helped found, build or grow raised $127.7 million collectively.
+
+**Recognition** AngelList (now Wellfound) ranked Brett in the top 1% of designers.
+
+In others' words
+
+> “Brett is a high caliber creative who practices his craft with an understanding of user psychology.” — Nir Eyal, author of _Hooked_
+
+> “Creative, joyful, and hard-working, I loved working with Brett on design for apps and AR prototypes.” — Scott Snibbe
+
+Go deeper
+
+-   [AI product design→](https://www.brett.red/ai-product-design)
+-   [Design engineering→](https://www.brett.red/design-engineering)
+-   [Anchor Maps→](https://www.brett.red/anchormaps)
+-   [Wearable work→](https://www.brett.red/levels)
+
+© Brett Red [Sitemap](https://www.brett.red/sitemap.xml)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# AI Product Design — Layer1 & Medicare
+
+How Brett Red designed for two AI tasks — checking the evidence behind a Layer1 search result and getting help with a Medicare signup question.
+
+Canonical: https://www.brett.red/ai-product-design
+
+---
+
+[Brett Red](https://www.brett.red/) Field note / 02
+
+AI product design
+
+# Make the capability feel useful.
+
+When someone asks AI a question, **what do they need to see before they act on the answer?**
+
+* * *
+
+The stance
+
+## Start with the human decision.
+
+At Layer1, I worked on a way to search a personal archive by asking a question. A chat reply could tell you what happened. To check it, you needed the original material behind the reply. I designed the search experience around both.
+
+In the Medicare signup prototype, a person can ask whether COBRA counts as coverage through a job. The guide already knows which question they’re on. They can read the explanation, change an earlier answer and see how their next steps change.
+
+Design principles
+
+**Legibility** Explain what the system can do, what it used, and where uncertainty remains.
+
+**Control** Give people useful choices, clear revision paths, and a way to recover from a bad result.
+
+**Context** Put assistance inside the workflow rather than asking people to translate their work into a generic chat interaction.
+
+**Proof** Measure whether the experience helps people complete the job, not merely whether they use the feature.
+
+Related work
+
+Explore the Layer1 interface and the Medicare prototype, which uses scripted sample answers. My other AI work includes [1PRM AI](https://www.1prm.ai/).
+
+-   [Medicare signup→](https://www.brett.red/medicare)
+-   [Layer1 prototype→](https://www.brett.red/layer1)
+-   [Design engineering→](https://www.brett.red/design-engineering)
+
+© Brett Red [About Brett](https://www.brett.red/about)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Anchor Maps — Spatial Notes & AR Prototyping
+
+Explore Anchor Maps, Brett Red’s experiment in attaching notes, photos, videos, and links to physical spaces, from real-world tests to Unity prototypes.
+
+Canonical: https://www.brett.red/anchormaps
+
+---
+
+# Anchor maps
+
+## Overview
+
+During lockdown, I wanted to leave digital notes in physical spaces. That idea became Anchor Maps. Move your phone to find a surface, then tap to pin a note, photo, video or link to that spot.
+
+## Approach
+
+My first prototype was a stack of sticky notes. I walked around my house putting information where I would need it. That experiment led to a Unity prototype. After about a month of testing, I started building the app.
+
+[Project animation](https://www.brett.red/assets/anchor-maps-loop.mp4)
+
+## Wanna try it out?
+
+[
+
+Apple App Store
+
+](https://www.anchormaps.app/#1)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Anthem — Health OS Product Design
+
+Explore Brett Red’s Health OS work at Doc.ai: a shared timeline connecting health records, scans, appointments, and conversations. Watch the walkthrough.
+
+Canonical: https://www.brett.red/anthem
+
+---
+
+[← Back to all projects](https://www.brett.red/)
+
+# Anthem
+
+Health OS · Doc.ai
+
+## Overview
+
+I worked on Health OS at Doc.ai, exploring how a shared interface could help patients, their families, and doctors make sense of a person’s health history.
+
+The concept brought records, scans, appointments, and conversations into one timeline, so people could see what happened, understand the context, and discuss what comes next.
+
+## Approach
+
+The design separated health events from conversations while keeping them connected. People could move from a timeline entry into the detail behind it—such as a scan or information about a treatment—without losing the larger picture.
+
+The walkthrough includes interface designs and a filmed concept demo of a patient, family member, and doctor reviewing information together on a large screen.
+
+[Anthem Health OS — project walkthrough by Brett Red](https://www.loom.com/embed/1df91cef93a14400bb9632d85c245474)
+
+Health OS walkthrough · 6 min 37 sec [Watch on Loom ↗](https://www.loom.com/share/1df91cef93a14400bb9632d85c245474)
+
+© Brett Red [More projects →](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Arya Works — Product Systems & Interface Design
+
+See Brett Red’s work bringing Arya’s tools into a connected product system, with an adaptive interface and a shared design file for the wider team.
+
+Canonical: https://www.brett.red/arya
+
+---
+
+# Arya Works
+
+✨
+
+Connect to Content
+
+Add layers or components to swipe between.
+
+## Overview
+
+When I joined Arya, the team had sold pilots using a handful of tools built with Material Design. Each tool worked on its own, but moving between them was confusing. My job was to bring them together in a single interface that could adapt to different customers.
+
+## Approach
+
+I gathered the existing screens and experiments into one design file. That gave everyone at Arya a way to trace a feature through the product and see which other screens would need to change.
+
+[Arya Works walkthrough](https://www.loom.com/embed/c6df685c46ef4ef0844f227da1121989?sid=3156acd0-6528-41ba-be93-1866aea94b8e)
+
+## Rebrand
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Connect with Brett Red | Product Design & Collaboration
+
+Connect with Brett Red to discuss product design, design engineering, prototyping, and collaboration. Find the scheduling experience on this page.
+
+Canonical: https://www.brett.red/calendly
+
+---
+
+[
+
+# Time and Energy
+
+## The currency that the universe trades in. Let's keep it short and fun.
+
+](https://www.brett.red/)
+
+[Schedule a call with Brett Red](https://calendly.com/brettred?embed_domain=www.brett.red&embed_type=Inline&hide_gdpr_banner=1)
+
+Thank You
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Design Engineering & Interactive Prototyping
+
+Brett Red went from paper notes to a Unity prototype for Anchor Maps and built a workflow for testing projected interfaces at Facebook Building 8.
+
+Canonical: https://www.brett.red/design-engineering
+
+---
+
+[Brett Red](https://www.brett.red/) Field note / 03
+
+Design engineering
+
+# Prototype the question, not just the screen.
+
+Design engineering helps a team learn faster by putting the interaction itself in front of people—before a plan hardens into a build.
+
+* * *
+
+The practice
+
+## Use making to reduce ambiguity.
+
+For Anchor Maps, I started with sticky notes. I walked through my house and left information where someone might need it. Once I knew which notes were worth leaving, I built a Unity prototype to test how people could place them with a phone.
+
+At Facebook Building 8, our Sequoia hardware could project an interface onto surfaces around a room. I built a workflow to test the interactions at that scale. One question kept coming up. How should the interface change when another person joins in?
+
+Where it matters
+
+**New inputs** Wearables, touchless interaction, and other interfaces that need to be experienced rather than merely described.
+
+**Spatial products** AR prototypes and map-based experiences where context, motion, and place shape the design.
+
+**Product systems** Interaction and visual systems that help a team build consistently while retaining product character.
+
+Portfolio evidence
+
+Try the spatial interactions in [Orbi](https://www.brett.red/orbi), explore the virtual workspace in [MindOS](https://www.brett.red/mindos) or see how I approached personal search in [Layer1](https://www.brett.red/layer1).
+
+-   [Anchor Maps→](https://www.brett.red/anchormaps)
+-   [Facebook Building 8→](https://www.brett.red/fb)
+-   [About Brett→](https://www.brett.red/about)
+
+© Brett Red [AI product design](https://www.brett.red/ai-product-design)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Doc.ai — Health Product Design & Leadership
+
+Read Brett Red’s account of product design at Doc.ai, spanning strategic exploration, hands-on product work, and collaboration across the company.
+
+Canonical: https://www.brett.red/doc-ai
+
+---
+
+# Doc.ai
+
+About
+
+At Doc.ai, I spent my time between conversations with clients and hands-on product design. Some days I worked with the leadership team to explore where our healthcare products could go next. Other days I was down in the details, figuring out how to bring a visit, a scan and a follow-up conversation together in a patient’s timeline. You can see that work in the Anthem Health OS walkthrough.
+
+[Doc.ai walkthrough](https://www.loom.com/embed/53b79ffb83d54a0aacb9e58d3126db19?sid=a6af0c01-2e1b-473e-b514-41021f8091b8)
+
+[Doc.ai walkthrough](https://www.loom.com/embed/e2229fb18911401e810cefa72da9ffb0?sid=cb2de767-93ad-4f15-9d3c-237d3dfe5488)
+
+[Doc.ai walkthrough](https://www.loom.com/embed/9d008096cdbc4a748c70d0f1d9a9c30c?sid=62978dfa-1414-4177-b463-550e6793ba37)
+
+[Doc.ai walkthrough](https://www.loom.com/embed/1df91cef93a14400bb9632d85c245474?sid=e447d83c-be89-449a-97af-552a8d794004)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Facebook Building 8 — Sequoia Prototyping
+
+Explore Brett Red’s Sequoia work at Facebook Building 8: projection-based smart-home experiences, custom hardware, and a rapid prototyping workflow.
+
+Canonical: https://www.brett.red/fb
+
+---
+
+# Facebook B8
+
+## Overview
+
+At Facebook’s Building 8, I worked on Sequoia, a projection-based smart home assistant for entertainment. We built custom hardware that could project onto almost any surface, allowing us to explore shared digital experiences in the home.
+
+## Approach
+
+I started by building a fast prototyping workflow, combining tools that let me test ideas close to the final experience. Because the interface was projected into a room, it was inherently shared. Adapting it to the number of people present became a key design challenge. I can’t share more of the details, but the examples below offer a glimpse of the exploration.
+
+[Project animation](https://framerusercontent.com/assets/IkUoMIiLoP7a8pOWWpRZaOfjdvM.mp4)
+
+[Project animation](https://framerusercontent.com/assets/MVLy9DRXVbtYo1vgGTZFhvU24xc.mp4)
+
+[Project animation](https://framerusercontent.com/assets/Mk9Zh2tqOE0KUddC37exbN0tCjI.mp4)
+
+© Brett Red
+
+[About Brett](https://www.brett.red/about)
+
+[Selected work](https://www.brett.red/about#selected-work)
+
+[Connect](https://www.brett.red/calendly)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Intel & GE — Energy-Saving Campaign Animations
+
+See Brett Red’s code-driven Intel and GE campaign animations, explaining energy saving through isometric motion designed for websites and social media.
+
+Canonical: https://www.brett.red/intel
+
+---
+
+[← Back to all projects](https://www.brett.red/)
+
+# Intel
+
+Energy-saving campaign · Web & social animation
+
+## Overview
+
+My client came to me wanting to explain the future of energy saving. They needed specific web animations for their website, as well as short, shareable pieces that could support growth and reach on social media.
+
+The challenge was to make a technical story clear at a glance, whether someone encountered it on a full web page or while scrolling through a social feed.
+
+## Approach
+
+I translated the story into a family of isometric animations. Each piece focused on one idea: a partnership, savings, smarter machinery, or a connected network.
+
+A shared visual language and carefully sequenced motion tied the series together. The aim was to make the ideas understandable, memorable, and easy to share—not just to add movement.
+
+## The animations
+
+These animations are silent. Use each video’s controls to play or pause it.
+
+[Intel and GE partnership animation](https://www.brett.red/assets/intel/animation-01.mp4)
+
+### Connecting the partnership
+
+A central “E” builds above the GE and Intel chips, bringing environmental and economic benefit into one visual. Travelling paths connect the two brands.
+
+[Energy savings illustrated by moving blocks](https://www.brett.red/assets/intel/animation-02.mp4)
+
+### Making savings visible
+
+Money-marked blocks rise and fall across an isometric grid. Their changing heights give an abstract savings message a simple, visible form.
+
+[Connected industrial machinery animation](https://www.brett.red/assets/intel/animation-03.mp4)
+
+### Explaining the machinery
+
+An industrial machine opens into its component parts, surrounded by sensors and connected paths. The animation makes the relationship between the machine and its monitoring systems easier to follow.
+
+[Cloud and connected energy network animation](https://www.brett.red/assets/intel/animation-05.mp4)
+
+### Showing the network
+
+Coloured signals travel between a cloud and connected energy and device icons. The repeating paths explain the idea of a system that shares information rather than a set of isolated parts.
+
+## From illustration to code
+
+1.  ### Break the scene into parts
+
+    I separated the scenes into components—chips, machines, tiles, icons, and paths—so their movement could be controlled individually.
+
+2.  ### Choreograph the motion
+
+    In code, I sequenced position, rotation, scale, and reveals. Shared timing and staggered starts guided the eye through the story instead of making everything move at once.
+
+3.  ### Build a repeatable loop
+
+    I refined the pacing and the transition back to the start, so each piece could repeat without an abrupt reset or a long explanation.
+
+4.  ### Prepare it for both channels
+
+    I checked the framing at different sizes and balanced detail with file weight. Each animation needed to work inside a website and stand on its own in a social feed.
+
+## A successful campaign
+
+The campaign was a success. The animations gave the client a clear, recognisable way to explain an otherwise abstract energy-saving story and carry it across web and social media.
+
+One of the pieces appeared in GE’s ecomagination social campaign, shown here. It’s an example of the work doing what it was made for: communicating the idea in a format people could watch and share.
+
+[Image: GE ecomagination social post featuring the Intel and GE campaign animation](https://www.brett.red/assets/intel/campaign-social.jpg)
+
+Campaign in use on GE’s ecomagination social account.
+
+© Brett Red[More projects →](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Layer1 — AI Search & Personal Memory Interface
+
+Brett Red designed a conversational search interface for Layer1 that pairs answers with the original material people need to check and use them.
+
+Canonical: https://www.brett.red/layer1
+
+---
+
+# Layer 1
+
+## Overview
+
+Layer1 stores a record of what you see and hear on your computer. It compresses that information and keeps it on your device. People struggled to find what they needed in the archive, even with tips on how to search. I joined the team to design a way to search it by asking questions in everyday language.
+
+## Approach
+
+I started with a chat interface. But if you ask what you agreed to in a meeting, a summary only gets you part of the way there. You might need to check the exact wording or find a document you discussed. I designed the interface to bring the answer, its supporting evidence and the relevant material together.
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Levels Health — Engagement & Interaction Design
+
+See Brett Red’s Levels Health work on retention, re-engagement, interaction details, and positive reinforcement in a health-focused product experience.
+
+Canonical: https://www.brett.red/levels
+
+---
+
+# Levels Health
+
+About
+
+At Levels Health, I worked on retention and re-engagement. My work ranged from initiatives that lifted engagement by 30% to polishing the timing of an animation. Working on a distributed team taught me to make design decisions independently and share the thinking behind them. [Click here](https://www.levelshealth.com/) to see what levels is up to.
+
+[Levels Health walkthrough](https://www.loom.com/embed/c6df685c46ef4ef0844f227da1121989?sid=3156acd0-6528-41ba-be93-1866aea94b8e)
+
+[Levels Health walkthrough](https://www.loom.com/embed/b618d5882ca94c22a67667940c8bae2b?sid=6df81946-60e8-4913-9d53-0959a3848878)
+
+Rewards and positive reinforcement
+
+I wanted small wins to feel worth repeating. These animations show how I used motion to acknowledge progress in a view people would see over and over again.
+
+[Project animation](https://framerusercontent.com/assets/z3T8sZmQCFF5pejcUokIzwPPOc.mp4)
+
+[Project animation](https://framerusercontent.com/assets/QhvQjZoe6krqYUNfhv1UyyhnnX8.mp4)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Medicare Signup — From 35 Steps to 5
+
+Brett Red cut Medicare signup from 35 steps to 5 while working with the National Design Studio. Explore the five questions in the interactive prototype.
+
+Canonical: https://www.brett.red/medicare
+
+---
+
+[← Back to all projects](https://www.brett.red/)
+
+# Medicare
+
+Service design · Guided experience · Interactive prototype
+
+## I cut Medicare signup from 35 steps to 5
+
+The National Design Studio recruited me to work on Medicare. Together, we built the signup flow around five questions about each person’s situation. Their answers guided what they saw next.
+
+## What the interviews changed
+
+In other products, I’d often aimed for fewer words on screen and a faster path through signup. In-depth interviews with people preparing to enroll in Medicare made me rethink both goals. A question about existing coverage takes only a moment to read, yet it can leave someone wondering which coverage counts and what their answer will change.
+
+That changed what we kept on screen. People could look back at an earlier answer, change it, and see how their next steps changed. We put help beside each question so they could pause for an explanation and pick up where they left off.
+
+## On Instagram
+
+It was cool to see the work get attention from [@atlasberry008](https://www.instagram.com/atlasberry008/) and others. All the teams had shared ideas and design patterns along the way, so it was awesome to see them [show up on the big screen](https://www.instagram.com/atlasberry008/reel/Dd8whqShsBi/).
+
+[Instagram reel by atlasberry008](https://www.instagram.com/reel/Dd8whqShsBi/embed/)
+
+## Try the guided experience
+
+At any question, choose “Ask about this” to open the guide or “Listen” to hear the question and why it matters.
+
+[Open full screen](https://www.brett.red/prototypes/medicare/index.html)
+
+Portfolio prototype with sample plans, prices, and guidance—not medical, insurance, or enrollment advice. Please use fictional answers. No application is submitted.
+
+Medicare · Guided flow
+
+[Interactive Medicare guided experience — portfolio prototype](https://www.brett.red/prototypes/medicare/index.html)
+
+Scroll inside the prototype to explore. Open full screen for a larger workspace. The contextual guide uses scripted sample responses; it is not a live AI service.
+
+## Help at every step
+
+### AI chat beside each question
+
+We added AI chat at every step. When the form asked about health coverage through a job, for example, someone could ask whether COBRA counted. The guide already knew which question they were on, so they could ask in their own words and use the explanation to answer.
+
+### Hear the question and why it matters
+
+We added an audio option for people who are blind or have low vision. Choosing “Listen” reads the question aloud along with the reason we’re asking it. Someone hearing a question about timing gets the same context as someone reading the screen, and can replay it before deciding how to answer.
+
+[Image: Medicare homepage design with Meet your Medicare headline, photographs of people, and a layered sample Medicare card](https://www.brett.red/assets/medicare/hero-reference.png)
+
+A welcoming starting point: people first, with a clear way into the experience.
+
+© Brett Red[More projects →](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# MindOS — Spatial Thinking & TEDx
+
+Explore MindOS, Brett Red’s spatial workspace for connecting and sharing ideas in virtual reality, presented with Serban Porumbescu at TEDxSanFrancisco.
+
+Canonical: https://www.brett.red/mindos
+
+---
+
+[← Back to all projects](https://www.brett.red/)
+
+# MindOS
+
+Spatial thinking · Virtual reality · TEDxSanFrancisco
+
+## Overview
+
+Why are big ideas so hard to share? After years of working together, engineer Serban Porumbescu and I kept running into the same problem: we could explain an idea, but the connections behind it were much harder to communicate.
+
+MindOS grew out of that question. We built a virtual reality workspace where books, websites, videos, and 3D objects could become part of a connected map. A way to explore an idea and the thinking that led to it.
+
+## Approach
+
+I approached the experience through physical interactions: pick something up, give it a place, connect it to something else, and change its scale. The space around you becomes a canvas for thinking.
+
+The prototype let us show how an idea could expand into its references and relationships, then collapse back into a larger picture. We brought that vision to the TEDxSanFrancisco stage in 2016 with a demo of an entrepreneur’s connected world.
+
+[MindOS concept animation: objects unfold into connected turquoise and violet forms](https://www.brett.red/assets/mindos/ideas.mp4)
+
+Ideas, in every dimension.
+
+The original concept animation explores moving between an individual thought and the network around it.
+
+## Thinking with your hands
+
+These demos are silent. Use each video’s controls to play or pause it.
+
+[Pick up and place a 3D reference in the MindOS workspace](https://www.brett.red/assets/mindos/pick-and-place.mp4)
+
+### Give a thought a place
+
+Take a reference from the collection and place it in the space around you. A 3D object becomes something you can position, return to, and build an idea around.
+
+[Anchor a lightbulb representing an idea in virtual space](https://www.brett.red/assets/mindos/anchor.mp4)
+
+### Anchor the idea
+
+A lightbulb gives the central idea a visible home. Position it in the workspace, then arrange the thoughts and references that help explain it.
+
+[Connect books, web pages, and objects with visible lines](https://www.brett.red/assets/mindos/connect.mp4)
+
+### Make the connections visible
+
+Draw relationships between pieces of information. Books, web pages, and objects become a map someone else can explore, with the context behind the idea still attached.
+
+[Expand and collapse a connected model with two-handed gestures](https://www.brett.red/assets/mindos/scale.mp4)
+
+### Change your perspective
+
+Use both hands to change the scale of the model. Expand a connected world to explore its detail, then bring it back down to see how the pieces fit together.
+
+## The future of sharing ideas
+
+Serban and I shared the question behind MindOS, the limitations we saw in familiar tools, and a demonstration of the workspace at TEDxSanFrancisco. The ambition was to let someone explore the depth of an idea through its connections.
+
+[The future of sharing ideas — Serban Porumbescu and Brett Red at TEDxSanFrancisco](https://www.youtube-nocookie.com/embed/yFmuxjGLdQI)
+
+TEDxSanFrancisco · 2016[Watch on YouTube ↗](https://www.youtube.com/watch?v=yFmuxjGLdQI)
+
+© Brett Red[More projects →](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Navdy — Project Video & Portfolio
+
+Watch the Navdy project video featured in Brett Red’s portfolio, then explore related product-design case studies and interactive prototyping work.
+
+Canonical: https://www.brett.red/navdy
+
+---
+
+# Navdy
+
+[Navdy walkthrough](https://www.loom.com/embed/7ad790bcbffd4ef5928310df10ddbeff?sid=1ceedbe0-0f0a-428b-a409-e48b69d09ce6)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Orbi — A Body for AI
+
+Explore Brett Red’s 2016 spherical robot concept through original lighting studies and an interactive model of its shell, sensors, and fourteen actuators.
+
+Canonical: https://www.brett.red/orbi
+
+---
+
+[← Back to all projects](https://www.brett.red/)
+
+# Orbi
+
+[Image: Original Orbi concept render with a field of luminous dots beneath its white shell](https://www.brett.red/assets/orbi/hello.webp)
+
+## An assistant in the room
+
+In 2016 I designed Orbi as a body for an AI. I imagined a personal assistant that could come over when you called, or roll into the next room to check on the house while you were away. That led me to a sphere. It could move in any direction, and any side could turn toward you.
+
+## Saying hello with light
+
+The lighting was my favorite part. I wanted someone across the room to know when Orbi had noticed them. A few pixels under the shell could spell out a greeting, blink, or curl into a smile. Up close, the same panel that pressed against the floor could feel the weight of a hand.
+
+[Image: Top view of the original shell glowing turquoise](https://www.brett.red/assets/orbi/light-study.webp)
+
+[Image: Side view showing a thin band of white pixels and extended contact panels](https://www.brett.red/assets/orbi/horizon-study.webp)
+
+Lighting studies, May 2016. From above, the whole shell glows. From the side, a single band of pixels traces its equator.
+
+## Inside the sphere
+
+Fourteen panels had to fit flush against one curved skin. Behind each one, two coiled chains zip together into a rigid column that can push against the floor. The chains wind back into the body as the panel retracts. Between the actuators, twelve smaller openings in the frame make room for sound and range sensors. The battery, computer, and orientation sensor share the center.
+
+Choose **Exploded** to pull the layers apart, or **Drive** to see how a sequence of pushes moves the whole sphere.
+
+[Interactive Orbi site with assembled, exploded, and driving views](https://www.brett.red/prototypes/orbi/)
+
+Orbi interactive model
+
+© Brett Red[More projects](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)
+
+
+---
+
+# Triton Submarines — An Owner-Piloted Cockpit Concept
+
+An invitation aboard a Triton submarine led me to explore how owners could pilot their own dives, take underwater photographs, and monitor cabin conditions.
+
+Canonical: https://www.brett.red/triton-submarines
+
+---
+
+[← Back to all projects](https://www.brett.red/) [Visit Triton Submarines](https://tritonsubs.com/)
+
+# Triton Submarines
+
+Personal submarine · Cockpit interface concept
+
+## An invitation aboard
+
+I’d admired Triton’s submarines for years when the team invited me aboard for a dive. I took the opportunity to propose a cockpit that an owner could pilot while sharing the view with a guest.
+
+A Triton owner might travel by self-driving car, private jet and yacht, with sophisticated navigation at every step. Taking the sub out still meant bringing a pilot. In a cabin with room for three, that put the pilot between the owner and their guest. The center seat had the best view ahead, yet even the pilot had little visibility directly beneath the hull.
+
+## Designing for the owner’s seat
+
+The console put a pilot in front of an array of buttons and switches, many reserved for emergencies. I started with what an owner would want to know on an ordinary dive. Where are we headed? What’s below us? How is the cabin doing?
+
+I designed a touchscreen that pairs a 3D map of the seabed with live camera views. An owner could follow the route, look straight down at the reef or check the cabin systems, then turn back to the person beside them.
+
+[Image: A floating camera looks down on the submarine’s glass cabin over a reef.](https://www.brett.red/assets/triton/floating.webp)
+
+[Image: A wide-angle view of a coral head directly beneath the hull.](https://www.brett.red/assets/triton/keel.webp)
+
+Two views from the prototype. The floating camera frames the passengers in the sub, and the keel camera shows what’s directly below them.
+
+## Let the sub take the picture
+
+Passengers spent much of the dive behind a camera. As the water filtered out the warmer colors, their photos lost much of what they remembered seeing.
+
+I proposed built-in cameras and sensors that could adjust to the light and color at depth. The sub could photograph the reef and capture the people watching it, leaving the owner and their guest free to enjoy the dive.
+
+## Safety from any seat
+
+A widely reported submersible accident during the project made emergency readiness a pressing question for prospective buyers. How would someone who hadn’t memorized the switch panel recognize trouble or know what to do next?
+
+I gave air supply, cabin temperature and power a place on the diagnostics screen. Making those readings easy to find was a first step toward an interface that could help anyone aboard understand a warning and respond.
+
+## Try the cockpit
+
+Keep scrolling to approach the touchscreen. Then choose an icon to explore the map, cameras, diagnostics or robot arm.
+
+[Interactive Triton submarine cockpit](https://www.brett.red/triton/)
+
+Owner’s cockpit · Interactive prototype [Open prototype](https://www.brett.red/triton/)
+
+© Brett Red[More projects →](https://www.brett.red/)
+
+---
+
+[About Brett Red](https://www.brett.red/about) · [Selected work](https://www.brett.red/about#selected-work) · [Contact Brett](https://www.brett.red/calendly)

@@ -15,7 +15,7 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
       const context = await browser.newContext({ viewport: { width, height: 1000 }, isMobile: width < 834, hasTouch: width < 834 });
       const page = await context.newPage();
       const errors = [];
-      page.on('pageerror', (error) => { if (page.url().includes('/medicare.html')) errors.push(error.message); });
+      page.on('pageerror', (error) => { if (new URL(page.url()).pathname === '/medicare') errors.push(error.message); });
       // Leave the actual local Medicare prototype intact; isolate unrelated remote media.
       await page.route('**/*', (route) => route.request().resourceType() === 'document' && route.request().frame().parentFrame() && !route.request().url().includes('/prototypes/medicare/')
         ? route.fulfill({ contentType: 'text/html', body: '<!doctype html><body></body>' }) : route.continue().catch(() => {}));
@@ -42,12 +42,12 @@ for (const [engine, type] of Object.entries({ chromium, webkit })) {
       assert.equal(await card.locator('button,.br-medicare-caption').count(), 0);
       await page.screenshot({ path: join(output, `${engine}-${width}-card.png`) });
       const link = card.getByRole('link', { name: 'Explore the Medicare project' });
-      assert.equal(await link.getAttribute('href'), 'medicare.html');
+      assert.equal(await link.getAttribute('href'), '/medicare');
       // Keep 420px as a full-motion flow in both engines; also exercise the
       // complete reduced-motion experience at the other viewport sizes.
       if (width !== 420) await page.emulateMedia({ reducedMotion: 'reduce' });
       await link.focus(); await link.press('Enter');
-      await page.waitForURL(`${base}/medicare.html`);
+      await page.waitForURL(`${base}/medicare`);
       const copy = await page.locator('main').innerText();
       assert.ok(await page.getByRole('heading', { name: 'I cut Medicare signup from 35 steps to 5', exact: true }).isVisible());
       for (const text of ['National Design Studio', 'five questions']) assert.ok(copy.includes(text), text);
