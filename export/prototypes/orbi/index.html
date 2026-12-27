@@ -68,7 +68,11 @@
   #bars div{background:var(--ink);height:1px;min-height:1px}
   #hud .ticks{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;font-size:7.5px;color:var(--soft);text-align:center;margin-bottom:8px}
 
-  #stage .chrome,#stage .chrome *{transition:color .7s,border-color .7s,background-color .7s}
+  #stage .chrome *{transition:color .7s,border-color .7s,background-color .7s}
+  #stage .chrome{transition:opacity .45s,color .7s,border-color .7s,background-color .7s}
+  #stage[data-opening]{background:#000}
+  #stage[data-opening] .chrome{visibility:hidden;opacity:0;transition:none}
+  #stage[data-opening] #gl{transition:none;cursor:pointer}
   #stage.night{--paper:rgba(255,255,255,.5);--hair:rgba(0,0,0,.14);--mid:#3f3a34;--soft:#5f5952}
   #stage.night .seg,#stage.night #xray{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
   #stage.night .seg button[aria-pressed=true]{color:#fff}
@@ -128,7 +132,7 @@
 </head>
 <body>
 
-<div id="stage">
+<div id="stage" data-opening>
   <canvas id="gl"></canvas>
   <svg id="leaders"></svg>
   <div id="labels"></div>
@@ -566,6 +570,7 @@
 </script>
 <script type="module">
 import * as THREE from 'three';
+import { createOpening, REVEAL, ROLL, END } from './opening.js';
 import { ConvexGeometry } from 'three/addons/geometries/ConvexGeometry.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
@@ -583,6 +588,13 @@ const damp = (v,g,k,dt)=>v+(g-v)*(1-Math.exp(-k*dt));
 
 const stage = document.getElementById('stage');
 const canvas = document.getElementById('gl');
+let opening=null,openingTime=0;
+function finishOpening(){
+  opening?.dispose();
+  opening=null;
+  stage.removeAttribute('data-opening');
+}
+canvas.addEventListener('click',finishOpening,{once:true});
 let renderer;
 try{ renderer = new THREE.WebGLRenderer({canvas,antialias:true}); }
 catch(e){ document.getElementById('fallback').style.display='flex'; throw e; }
@@ -1178,6 +1190,7 @@ const CAPTION={
   drive:['click. it goes.','click anywhere on the floor and orbi rolls there and stops, or use <kbd>w</kbd><kbd>a</kbd><kbd>s</kbd><kbd>d</kbd>. drag to orbit. try the stairs.']
 };
 function setMode(m){
+  if(opening)finishOpening();
   if(m==='view'&&mode!=='view')placeRoom();
   mode=m;
   document.querySelectorAll('#modes .seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===m));
@@ -1198,12 +1211,13 @@ function refresh(){
   else cam.gAz=pre[0]+Math.PI*2*Math.round((cam.az-pre[0])/(Math.PI*2));
   cam.gEl=pre[1];cam.zoom=1;
 }
-function setXray(v){xray=v;document.getElementById('xray').setAttribute('aria-pressed',v);if(mode==='view')refresh();}
+function setXray(v){if(opening)finishOpening();xray=v;document.getElementById('xray').setAttribute('aria-pressed',v);if(mode==='view')refresh();}
 document.querySelectorAll('#modes .seg button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
 document.getElementById('xray').addEventListener('click',()=>setXray(!xray));
 addEventListener('keydown',ev=>{
   if(ev.metaKey||ev.ctrlKey||ev.altKey)return;
   const k=ev.key.toLowerCase();keys[k]=true;
+  if(opening&&['escape','enter','tab'].includes(k))finishOpening();
   if(k==='1')setMode('view');else if(k==='2')setMode('explode');else if(k==='3')setMode('drive');else if(k==='x')setXray(!xray);
   if(mode==='drive'&&['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k)&&stage.getBoundingClientRect().bottom>200)ev.preventDefault();
 });
@@ -1213,7 +1227,7 @@ addEventListener('blur',()=>{for(const k in keys)keys[k]=false;});
 /* pointer */
 const ptr={down:false,drag:false,x:0,y:0},pts=new Map();let pinch=0,lastTap=-1e9,tapX=0,tapY=0;
 const pinchDist=()=>{const [a,b]=[...pts.values()];return Math.hypot(a.x-b.x,a.y-b.y)||1;};
-const zoomBy=f=>{cam.zoom=clamp(cam.zoom*f,cam.lim.z0,cam.lim.z1);lastInteract=time;};
+const zoomBy=f=>{if(opening)finishOpening();cam.zoom=clamp(cam.zoom*f,cam.lim.z0,cam.lim.z1);lastInteract=time;};
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),groundPlane=new THREE.Plane(Y,0),hit=new V3();
 function steerTo(ev){
   const r=canvas.getBoundingClientRect();
@@ -1504,19 +1518,34 @@ function resize(){
   uRes.value.set(W*DPR,Hh*DPR);leadersEl.setAttribute('viewBox',`0 0 ${W} ${Hh}`);
 }
 addEventListener('resize',resize);resize();
-new IntersectionObserver(en=>{visible=en[0].isIntersecting;}).observe(stage);
+let inView=0;
+new IntersectionObserver(en=>{
+  const entry=en[en.length-1];
+  visible=entry.isIntersecting;
+  inView=entry.intersectionRatio;
+},{threshold:[0,.35]}).observe(stage);
 
 let last=performance.now();
 function frame(now){
   requestAnimationFrame(frame);
   const dt=clamp((now-last)/1000,0,0.05);last=now;
-  if(visible&&!window.__orbi.paused)tick(dt);
+  if(visible&&!window.__orbi.paused&&(!opening||inView>=.35))tick(dt);
 }
 function tick(dt){
+  if(opening){
+    openingTime+=dt;
+    if(openingTime<REVEAL){
+      opening.draw(renderer,openingTime,W,Hh);
+      return;
+    }
+    // Keep the original greeting and motion at frame zero until the dissolve.
+    dt=clamp(openingTime-ROLL,0,dt);
+    if(openingTime>=END)finishOpening();
+  }
   time+=dt;
   const aspect=W/Hh,portrait=aspect<0.9;
 
-  simulate(dt);
+  if(dt>0)simulate(dt);
 
   e=damp(e,mode==='explode'?1:0,3.4,dt);
   xr=damp(xr,xray?1:0,7,dt);
@@ -1633,6 +1662,8 @@ function tick(dt){
     renderer.setRenderTarget(null);renderer.autoClear=false;renderer.render(fsScene,fsCam);renderer.autoClear=true;
   }
 
+  if(opening)opening.draw(renderer,openingTime,W,Hh,pcam,realG.position);
+
   // labels
   const la=sstep(0.72,0.97,e);
   labelsEl.style.opacity=leadersEl.style.opacity=la;
@@ -1652,6 +1683,13 @@ function tick(dt){
 }
 const _m4=new THREE.Matrix4();
 setMode('view');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)finishOpening();
+else{
+  // Compile the room once now so the first visible roll won't stall the intro.
+  tick(0);
+  opening=createOpening();
+  opening.draw(renderer,0,W,Hh);
+}
 canvas.classList.add('on');
 requestAnimationFrame(frame);
 window.__orbi={robot,target,get roomPR(){return roomPR},set roomPR(v){roomPR=v;roomQ.lock=true;resize();},cam,acts,home,gtao,bokeh,keyL,hemi,winL,duskL,lampL,ledL,bloom,fsMat,ledU,pcam,get rr(){return rr},setMode,setXray,step:(n=60,dt=1/60)=>{for(let i=0;i<n;i++)tick(dt);},get mode(){return mode},get time(){return time}};
